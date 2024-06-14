@@ -3734,7 +3734,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
 }
 ````
 
-### 6.1. **Get Requst reset-password **
+### 6.1. **Get Requst reset-password**
 
 **API**
 localhost:4400/Green_Thumb/Email/reset-password 
