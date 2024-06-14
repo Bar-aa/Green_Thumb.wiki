@@ -2567,3 +2567,244 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im9tYXIiLCJlbWFpbCI6Im9tYXJ
     ]
 }
 ````
+# 4. CropPlaning.js
+### 4.1. **Get Requst**
+ ### **Test1** if User admin
+***
+
+**API**
+http://localhost:4400/Green_Thumb/Crop-rotations    
+***
+  
+**Header**
+````
+Authorization     
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM3ODY3MSwiZXhwIjoxNzE4MzgyMjcxfQ.3tCwqlBs_Pxm1ZDzPfwbU02TXPHDG26DNvVbeGTi3IU
+````
+**Response**
+````
+[
+    {
+        "rotation_id": 1,
+        "plot_id": 1,
+        "current_crop_id": 1,
+        "previous_crop_id": null,
+        "rotation_date": "2024-05-31T21:00:00.000Z"
+    },
+    {
+        "rotation_id": 2,
+        "plot_id": 2,
+        "current_crop_id": 2,
+        "previous_crop_id": null,
+        "rotation_date": "2024-07-14T21:00:00.000Z"
+    },
+    {
+        "rotation_id": 3,
+        "plot_id": 3,
+        "current_crop_id": 3,
+        "previous_crop_id": null,
+        "rotation_date": "2024-08-09T21:00:00.000Z"
+    },
+    {
+        "rotation_id": 4,
+        "plot_id": 4,
+        "current_crop_id": 4,
+        "previous_crop_id": null,
+        "rotation_date": "2024-06-19T21:00:00.000Z"
+    },
+    {
+        "rotation_id": 5,
+        "plot_id": 5,
+        "current_crop_id": 5,
+        "previous_crop_id": null,
+        "rotation_date": "2024-06-30T21:00:00.000Z"
+    },
+    {
+        "rotation_id": 6,
+        "plot_id": 6,
+        "current_crop_id": 6,
+        "previous_crop_id": null,
+        "rotation_date": "2024-08-04T21:00:00.000Z"
+    },
+    {
+        "rotation_id": 7,
+        "plot_id": 7,
+        "current_crop_id": 7,
+        "previous_crop_id": null,
+        "rotation_date": "2024-06-24T21:00:00.000Z"
+    },
+    {
+        "rotation_id": 8,
+        "plot_id": 8,
+        "current_crop_id": 8,
+        "previous_crop_id": null,
+        "rotation_date": "2024-07-09T21:00:00.000Z"
+    },
+    {
+        "rotation_id": 9,
+        "plot_id": 9,
+        "current_crop_id": 9,
+        "previous_crop_id": null,
+        "rotation_date": "2024-08-14T21:00:00.000Z"
+    }
+]
+````
+
+
+ ### **Test2** if User member
+***
+
+**API**
+ http://localhost:4400/Green_Thumb/Crop-rotations 
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1hZEBleGFtcGxlLmNvbSIsInJvbGUiOiJtZW1iZXIiLCJpYXQiOjE3MTgzNzg3NDksImV4cCI6MTcxODM4MjM0OX0.0mhB9S-GO5hm5tcUsOMg87SSbRUJ47_yipLJQuRPI_Q
+````
+**Response**
+````
+{
+    "message": "Access denied"
+}
+````
+ ### **Test3** if without Token 
+***
+
+**API**
+ http://localhost:4400/Green_Thumb/Crop-rotations  
+***
+  
+**Header**
+````
+empty 
+````
+**Response**
+````
+{
+    "message": "Access token required"
+}
+````
+///////////////////////////////////////////////////////////////////
+### 4.2. **Get Requst--get CropRotationByID**
+ ### **Test1** if User admin
+***
+
+**API**
+http://localhost:4400/Green_Thumb/Crop-rotations/4 
+***
+  
+**Header**
+````
+Authorization     
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM3ODg1NSwiZXhwIjoxNzE4MzgyNDU1fQ.INrgZGCmamrIOidZJdN1NYa8J3KQjhUiwSuwO4sUAuY
+````
+**Response**
+````
+{
+    "rotation_id": 4,
+    "plot_id": 4,
+    "current_crop_id": 4,
+    "previous_crop_id": null,
+    "rotation_date": "2024-06-19T21:00:00.000Z"
+}
+````
+
+
+ ### **Test2** if User member
+***
+
+**API**
+ http://localhost:4400/Green_Thumb/Crop-rotations/4
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1hZEBleGFtcGxlLmNvbSIsInJvbGUiOiJtZW1iZXIiLCJpYXQiOjE3MTgzNzg5MTUsImV4cCI6MTcxODM4MjUxNX0.FV_xQYd5G1p2rtrcE2xaxTg8ub1nU12Fm9M5TmXh1eQ
+````
+**Response**
+````
+{
+    "rotation_id": 4,
+    "plot_id": 4,
+    "current_crop_id": 4,
+    "previous_crop_id": null,
+    "rotation_date": "2024-06-19T21:00:00.000Z"
+}
+````
+ ### **Test3** if invalid id
+***
+
+**API**
+ http://localhost:4400/Green_Thumb/Crop-rotations/hh 
+***
+  
+**Header**
+````
+Authorization 
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1hZEBleGFtcGxlLmNvbSIsInJvbGUiOiJtZW1iZXIiLCJpYXQiOjE3MTgzNzg5MTUsImV4cCI6MTcxODM4MjUxNX0.FV_xQYd5G1p2rtrcE2xaxTg8ub1nU12Fm9M5TmXh1eQ
+````
+**Response**
+````
+{
+    "errors": [
+        {
+            "type": "field",
+            "value": "hh",
+            "msg": "Crop rotation ID must be an integer",
+            "path": "id",
+            "location": "params"
+        },
+        {
+            "type": "field",
+            "value": "hh",
+            "msg": "Crop Rotation ID does not exist in the database",
+            "path": "id",
+            "location": "params"
+        }
+    ]
+}
+````
+ ### **Test4** if User volunteer
+***
+
+**API**
+ http://localhost:4400/Green_Thumb/Crop-rotations/1
+***
+  
+**Header**
+````
+Authorization 
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhbWFhIiwiZW1haWwiOiJTYW1hYUBleGFtcGxlLmNvbSIsInJvbGUiOiJ2b2x1bnRlZXIiLCJpYXQiOjE3MTgzNzkwMjMsImV4cCI6MTcxODM4MjYyM30.VZzWeF1pocj1h4LUcZ2sdKr8sKQCHlWpPdsPU8QRwaw
+````
+**Response**
+````
+{
+    "message": "Access denied"
+}
+````
+
+ ### **Test5** if invalid token
+***
+
+**API**
+http://localhost:4400/Green_Thumb/Crop-rotations/1
+***
+  
+**Header**
+````
+Authorization 
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM2NDI2MywiZXhwIjoxNzE4MzY3ODYzfQ.0L5ms-cZv-zJVMugOg-UnX7Kl4K6GgcoFHKcc_qv9u8
+````
+**Response**
+````
+
+    {
+    "message": "Invalid token"
+    }
+
+````
+
+
