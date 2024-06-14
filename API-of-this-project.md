@@ -2462,7 +2462,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
     ]
 }
 ````
-### 3.6. **POST Requst**
+### 3.6. **DELETE Requst**
  ### **Test1** if User admin
 ***
 
