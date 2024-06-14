@@ -3782,10 +3782,7 @@ localhost:4400/Green_Thumb/Plots
   
 **Header**
 ````
-{
  Authorization eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im1vbmEiLCJlbWFpbCI6Im1vbmFAZXhhbXBsZS5jb20iLCJyb2xlIjoidm9sdW50ZWVyIiwiaWF0IjoxNzE4MzcyNzg4LCJleHAiOjE3MTgzNzYzODh9.hGZv_ZTNURgWqNyrg1hQTUkPO5mH4ZjHrVB9Q_0Scsg  
-}
-
 ````
 **Response**
 ````
@@ -3884,11 +3881,8 @@ localhost:4400/Green_Thumb/Plots
 ***
  **Header**
 ````
-{
  Authorization 
 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im1vbmEiLCJlbWFpbCI6Im1vbmFAZXhhbXBsZS5jb20iLCJyb2xlIjoidm9sdW50ZWVyIiwiaWF0IjoxNzE4MzcyNzg4LCJleHAiOjE3MTgzNzYzODh9.hGZv_ZTNURgWqNyrg1hQTUkPO5mH4ZjHrVB9Q_0Scsg
-}
-
 ```` 
 
 **Response**
@@ -3910,10 +3904,7 @@ localhost:4400/Green_Thumb/Plots/1
   
 **Header**
 ````
-{
 empty
-}
-
 ````
 **Response**
 ````
@@ -3930,11 +3921,8 @@ localhost:4400/Green_Thumb/Plots/1
 ***
  **Header**
 ````
-{
  Authorization 
 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im1vbmEiLCJlbWFpbCI6Im1vbmFAZXhhbXBsZS5jb20iLCJyb2xlIjoidm9sdW50ZWVyIiwiaWF0IjoxNzE4MzcyNzg4LCJleHAiOjE3MTgzNzYzODh9.hGZv_ZTNURgWqNyrg1hQTUkPO5mH4ZjHrVB9Q_0Scsg
-}
-
 ```` 
 
 **Response**
@@ -3957,10 +3945,8 @@ localhost:4400/Green_Thumb/Plots/20
 ***
  **Header**
 ````
-{
  Authorization 
 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im1vbmEiLCJlbWFpbCI6Im1vbmFAZXhhbXBsZS5jb20iLCJyb2xlIjoidm9sdW50ZWVyIiwiaWF0IjoxNzE4MzcyNzg4LCJleHAiOjE3MTgzNzYzODh9.hGZv_ZTNURgWqNyrg1hQTUkPO5mH4ZjHrVB9Q_0Scsg
-}
 
 ```` 
 
@@ -3978,7 +3964,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im1vbmEiLCJlbWFpbCI6Im1vbmF
     ]
 }
 ````
-////////////////////////////////////////////////////////////////////////////////////
+
 ### 7.3. **POST Requst**
  ### **Test1** adding plot by volunteer (403Forbidden)
 ***
@@ -3989,10 +3975,10 @@ localhost:4400/Green_Thumb/Plots
   
 **Header**
 ````
-{
+
 Authorization
 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im1vbmEiLCJlbWFpbCI6Im1vbmFAZXhhbXBsZS5jb20iLCJyb2xlIjoidm9sdW50ZWVyIiwiaWF0IjoxNzE4MzcyNzg4LCJleHAiOjE3MTgzNzYzODh9.hGZv_ZTNURgWqNyrg1hQTUkPO5mH4ZjHrVB9Q_0Scsg
-}
+````
 **Body**
 ````
 
@@ -4019,10 +4005,8 @@ localhost:4400/Green_Thumb/Plots
 ***
  **Header**
 ````
-{
  Authorization 
 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImJhcmFhX2FkbWluIiwiZW1haWwiOiJzMTIwMjgxNjlAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM3NTA3MywiZXhwIjoxNzE4Mzc4NjczfQ.63k0AwRdMRVpPoCIQJyoWd-RzGKxW6sBqmLinD_CfKE
-}
 
 ```` 
 **Body**
@@ -4092,10 +4076,10 @@ localhost:4400/Green_Thumb/Plots/1
   
 **Header**
 ````
-{
+
 Authorization
 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImJhcmFhX2FkbWluIiwiZW1haWwiOiJzMTIwMjgxNjlAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM3NTA3MywiZXhwIjoxNzE4Mzc4NjczfQ.63k0AwRdMRVpPoCIQJyoWd-RzGKxW6sBqmLinD_CfKE
-}
+
 **Body**
 ````
 
@@ -4126,7 +4110,7 @@ localhost:4400/Green_Thumb/Plots/9
 {
 empty
 }
-
+````
 **Response**
 ````
 {
