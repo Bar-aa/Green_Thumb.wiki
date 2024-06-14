@@ -1190,7 +1190,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhbWFhIiwiZW1haWwiOiJTYW1
 }
 ````
 
-### 1.5. **DELETE Requst**
+### 2.5. **DELETE Requst**
  ### **Test1** if User admin
 ***
 
