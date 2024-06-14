@@ -1,5 +1,5 @@
 ## Docker Compose Configuration
-`version: '3.8'
+````version: '3.8'
 services:
   app:
     build: .
@@ -21,7 +21,9 @@ services:
     ports:
       - "3307:3306"  # Port mapping for MySQL service
     volumes:
-     - ./data:/var/lib/mysql  # Mounts the ./data directory on the host to /var/lib/mysql in the container`
+     - ./data:/var/lib/mysql  # Mounts the ./data directory on the host to /var/lib/mysql in the container
+````
+
 ### Explanation
 The above Docker Compose configuration defines two services: app for the Node.js application and mysql for the MySQL database. It sets up ports for external access, environment variables for database connection details, and volumes for persistent data storage.
 
