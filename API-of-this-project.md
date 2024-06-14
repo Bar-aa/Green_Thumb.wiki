@@ -3346,3 +3346,131 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
     "message": "Invalid token"
 }
 ````
+ # 5. KnowledgeRoute.js
+### 5.1. **POST Requst SignIn**
+ ### **Test1** if User admin 
+***
+
+**API**
+localhost:4400/Green_Thumb/signin  
+***
+  
+**Body**
+````
+{
+    "usernameOrEmail": "Areej",
+    "password": "baraashel"
+}
+
+````
+**Response**
+````
+{
+    "message": "Login successful",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM2NDI2MywiZXhwIjoxNzE4MzY3ODYzfQ.0L5ms-cZv-zJVMugOg-UnX7Kl4K6GgcoFHKcc_qv9u8"
+}
+````
+
+### **Test2** if User member
+***
+
+**API**
+localhost:4400/Green_Thumb/signin  
+***
+  
+**Body**
+````
+{
+    {
+    "usernameOrEmail": "ahmad",
+    "password": "baraashel"
+}
+}
+
+````
+**Response**
+````
+{
+ {
+    "message": "Login successful",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1hZEBleGFtcGxlLmNvbSIsInJvbGUiOiJtZW1iZXIiLCJpYXQiOjE3MTgzNjM2NjMsImV4cCI6MTcxODM2NzI2M30.YXV1ycIhR2wP3VMwWWi4bCfsZbuINX8nIQx1Rx9KUIs"
+}  
+}
+````
+### **Test3** if User volunteer
+***
+
+**API**
+localhost:4400/Green_Thumb/signin  
+***
+  
+**Body**
+````
+
+  {
+    "usernameOrEmail": "Samaa",
+    "password": "baraashel"
+}
+
+
+````
+**Response**
+````
+
+   {
+    "message": "Login successful",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhbWFhIiwiZW1haWwiOiJTYW1hYUBleGFtcGxlLmNvbSIsInJvbGUiOiJ2b2x1bnRlZXIiLCJpYXQiOjE3MTgzNjM4NDIsImV4cCI6MTcxODM2NzQ0Mn0.a7RY7oxTpDghImbBg1apcKJ4kyBpawv3vpPjUDKPjpo"
+ 
+}  
+
+````
+### **Test4** if User Parteners
+***
+
+**API**
+localhost:4400/Green_Thumb/signin  
+***
+  
+**Body**
+````
+{
+    "usernameOrEmail": "fatima",
+    "password": "baraashel"
+}
+
+````
+**Response**
+````
+
+ {
+    "message": "Login successful",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImZhdGltYSIsImVtYWlsIjoiZmF0aW1hQGV4YW1wbGUuY29tIiwicm9sZSI6InBhcnRuZXIiLCJpYXQiOjE3MTgzNjU3MzYsImV4cCI6MTcxODM2OTMzNn0.qMAm0rwkgEz7ztpAbsXLTRvf0pT42y-MgUDrHVl2JGI"
+}
+
+````
+### **Test2** if User auther
+***
+
+**API**
+localhost:4400/Green_Thumb/signin  
+***
+  
+**Body**
+````
+
+    {
+    "usernameOrEmail": "Omar",
+    "password": "baraashel"
+}
+
+
+````
+**Response**
+````
+
+ {
+    "message": "Login successful",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im9tYXIiLCJlbWFpbCI6Im9tYXJAZXhhbXBsZS5jb20iLCJyb2xlIjoiYXV0aG9yIiwiaWF0IjoxNzE4MzY1MzEyLCJleHAiOjE3MTgzNjg5MTJ9.kshx73dFJr3a5f0iZeHXbnUYGjF0mfstMJ99sDezRhI"
+}
+
+````
