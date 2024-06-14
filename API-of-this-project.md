@@ -1943,3 +1943,115 @@ empty
 }
 ````
 /////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+### 3.1. **Get Requst-- Get Knowledge by id **
+ ### **Test1** if User admin 
+***
+
+**API**
+localhost:4400/Green_Thumb/KnowledgeSharing/2 
+***
+  
+**Header**
+````
+Authorization
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM3MzI5OSwiZXhwIjoxNzE4Mzc2ODk5fQ.sxrKmhge6KOYyr_GBBKwucTyzW5Ym1ZLUJ8IHjn-7Xs  
+
+````
+**Response**
+````
+{
+    "article_id": 2,
+    "title": "Cucumber Growing Tips",
+    "content": "Cucumbers thrive in warm weather.",
+    "author_id": 5,
+    "created_at": "2024-06-14T06:10:00.000Z",
+    "updated_at": "2024-06-14T09:09:38.000Z"
+}
+````
+### **Test2** if  invaled id 
+***
+
+**API**
+ localhost:4400/Green_Thumb/KnowledgeSharing/h   
+***
+  
+**Header**
+````
+Authorization
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM3MzI5OSwiZXhwIjoxNzE4Mzc2ODk5fQ.sxrKmhge6KOYyr_GBBKwucTyzW5Ym1ZLUJ8IHjn-7Xs
+
+````
+**Response**
+````
+{
+    "errors": [
+        {
+            "type": "field",
+            "value": "h",
+            "msg": "ID must be an integer",
+            "path": "id",
+            "location": "params"
+        }
+    ]
+}
+````
+### **Test3** if without token 
+***
+
+**API**
+ localhost:4400/Green_Thumb/KnowledgeSharing/2  
+***
+  
+**Header**
+````
+empty    
+````
+**Response**
+````
+{
+    "message": "Access token required"
+}
+````
+### **Test4** if User member  
+***
+
+**API**
+localhost:4400/Green_Thumb/KnowledgeSharing/2   
+***
+  
+**Header**
+````
+Authorization
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1hZEBleGFtcGxlLmNvbSIsInJvbGUiOiJtZW1iZXIiLCJpYXQiOjE3MTgzNzM3OTEsImV4cCI6MTcxODM3NzM5MX0.hUUfAmD_quDIoZPESrSILlOf4sGIzd6b0L3NN6sOvzI 
+
+````
+**Response**
+````
+{
+    "article_id": 2,
+    "title": "Cucumber Growing Tips",
+    "content": "Cucumbers thrive in warm weather.",
+    "author_id": 5,
+    "created_at": "2024-06-14T06:10:00.000Z",
+    "updated_at": "2024-06-14T09:09:38.000Z"
+}
+````
+### **Test5** if not found
+***
+
+**API**
+ localhost:4400/Green_Thumb/knowledgeSharing/20  
+***
+  
+**Header**
+````
+Authorization 
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1hZEBleGFtcGxlLmNvbSIsInJvbGUiOiJtZW1iZXIiLCJpYXQiOjE3MTgzNzM3OTEsImV4cCI6MTcxODM3NzM5MX0.hUUfAmD_quDIoZPESrSILlOf4sGIzd6b0L3NN6sOvzI
+````
+**Response**
+````
+{
+    "message": "Knowledge item not found"
+}
+````
