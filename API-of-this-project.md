@@ -2806,5 +2806,159 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
     }
 
 ````
+ ### 4.3. **POST Requst**
+ ### **Test1** if User admin
+***
+
+**API**
+http://localhost:4400/Green_Thumb/Crop-rotations
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM3OTQ2NSwiZXhwIjoxNzE4MzgzMDY1fQ.GcthKaent52D5b3bY2dP8LMzgxuv0fh5K-k4pSUUHtE
+````
+**Body**
+````
+{
+        "plot_id": 2,
+        "current_crop_id": 2,
+        "previous_crop_id": 2,
+        "rotation_date": "2024-05-31T21:00:00.000Z"
+}
+
+````
+**Response**
+````
+{
+    "id": 10,
+    "plot_id": 2,
+    "current_crop_id": 2,
+    "previous_crop_id": 2,
+    "rotation_date": "2024-05-31T21:00:00.000Z"
+}
+````
+ ### **Test2** if User member
+***
+
+**API**
+ http://localhost:4400/Green_Thumb/Crop-rotations
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1hZEBleGFtcGxlLmNvbSIsInJvbGUiOiJtZW1iZXIiLCJpYXQiOjE3MTgzNzk1MTYsImV4cCI6MTcxODM4MzExNn0.t3gC92UfGynaky4A0WElIbbqciIEId-iiIKkmK8S9dA
+````
+**Body**
+````
+{
+         "plot_id": 2,
+        "current_crop_id": 2,
+        "previous_crop_id": 2,
+        "rotation_date": "2024-05-31T21:00:00.000Z"
+}
+
+````
+**Response**
+````
+{
+    "id": 11,
+    "plot_id": 2,
+    "current_crop_id": 2,
+    "previous_crop_id": 2,
+    "rotation_date": "2024-05-31T21:00:00.000Z"
+}
+````
+###  **Test3** if foregn key validation
+***
+
+**API**
+ http://localhost:4400/Green_Thumb/Crop-rotations
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1hZEBleGFtcGxlLmNvbSIsInJvbGUiOiJtZW1iZXIiLCJpYXQiOjE3MTgzNzk1MTYsImV4cCI6MTcxODM4MzExNn0.t3gC92UfGynaky4A0WElIbbqciIEId-iiIKkmK8S9dA
+````
+**Body**
+````
+{
+       "plot_id": 30,
+        "current_crop_id": 20,
+        "previous_crop_id": 20,
+        "rotation_date": "2024-05-31T21:00:00.000Z"
+}
+
+````
+**Response**
+````
+{
+   {
+    "errors": [
+        {
+            "type": "field",
+            "value": 30,
+            "msg": "Plot ID does not exist in the database",
+            "path": "plot_id",
+            "location": "body"
+        },
+        {
+            "type": "field",
+            "value": 20,
+            "msg": "Crop ID does not exist in the database",
+            "path": "current_crop_id",
+            "location": "body"
+        },
+        {
+            "type": "field",
+            "value": 20,
+            "msg": "Crop ID does not exist in the database",
+            "path": "previous_crop_id",
+            "location": "body"
+        }
+    ]
+} 
+}
+````
+###  **Test4** if invalid date
+***
+
+**API**
+ http://localhost:4400/Green_Thumb/Crop-rotations
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1hZEBleGFtcGxlLmNvbSIsInJvbGUiOiJtZW1iZXIiLCJpYXQiOjE3MTgzNzk1MTYsImV4cCI6MTcxODM4MzExNn0.t3gC92UfGynaky4A0WElIbbqciIEId-iiIKkmK8S9dA
+````
+**Body**
+````
+{
+        "plot_id": 2,
+        "current_crop_id": 2,
+        "previous_crop_id": 2,
+        "rotation_date": "fff"
+}
+
+````
+**Response**
+````
+{
+ "errors": [
+        {
+            "type": "field",
+            "value": "fff",
+            "msg": "Rotation date must be a valid date",
+            "path": "rotation_date",
+            "location": "body"
+        }
+    ] 
+}
+````
+
 
 
