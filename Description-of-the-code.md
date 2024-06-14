@@ -150,11 +150,11 @@ app.listen(PORT, () => {
 The setup of this repository is based on a variety of environment variables, which enables modification of important application settings. These variables are used to configure ports, create connections, specify the environment mode, and control security-related elements such as JSON Web Token (JWT) secrets.
 
 **Included Environment Variables:**
-DATABASE
-DATABASE_HOST
-DATABASE_USER
-DATABASE_PASSWORD
-JWT_SECRET
-SMTP_MAIL
-SMTP_PASSWORD
+DATABASE ,
+DATABASE_HOST ,
+DATABASE_USER ,
+DATABASE_PASSWORD ,
+JWT_SECRET ,
+SMTP_MAIL ,
+SMTP_PASSWORD .
 
