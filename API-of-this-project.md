@@ -839,12 +839,12 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1
     "message": "Access denied"
 }
 ````
-### 2.1. **Get Requst**
+### 2.1. **Get Requst by date **
  ### **Test1** if User admin
 ***
 
 **API**
- localhost:4400/Green_Thumb/Volunteer/date/2024-06-20   //Get  Volunteer by date
+ localhost:4400/Green_Thumb/Volunteer/date/2024-06-20   
 ***
   
 **Header**
@@ -867,17 +867,17 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
     }
 ]
 ````
- ### **Test1** if User admin
+ ### **Test2** if User volunteer
 ***
 
 **API**
- localhost:4400/Green_Thumb/Volunteer/date/2024-06-20   //Get  Volunteer by date
+ localhost:4400/Green_Thumb/Volunteer/date/2024-06-20  
 ***
   
 **Header**
 ````
 Authorization    
-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM2NDI2MywiZXhwIjoxNzE4MzY3ODYzfQ.0L5ms-cZv-zJVMugOg-UnX7Kl4K6GgcoFHKcc_qv9u8
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhbWFhIiwiZW1haWwiOiJTYW1hYUBleGFtcGxlLmNvbSIsInJvbGUiOiJ2b2x1bnRlZXIiLCJpYXQiOjE3MTgzNjM4NDIsImV4cCI6MTcxODM2NzQ0Mn0.a7RY7oxTpDghImbBg1apcKJ4kyBpawv3vpPjUDKPjpo
 ````
 **Response**
 ````
@@ -893,6 +893,71 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
         "phone_number": "123-456-7890"
     }
 ]
+````
+
+### **Test3** if User partenr
+***
+
+**API**
+ localhost:4400/Green_Thumb/Volunteer/date/2024-06-20  
+***
+  
+**Header**
+````
+Authorization    
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImZhdGltYSIsImVtYWlsIjoiZmF0aW1hQGV4YW1wbGUuY29tIiwicm9sZSI6InBhcnRuZXIiLCJpYXQiOjE3MTgzNjU3MzYsImV4cCI6MTcxODM2OTMzNn0.qMAm0rwkgEz7ztpAbsXLTRvf0pT42y-MgUDrHVl2JGI
+````
+**Response**
+````
+{
+    "message": "Access denied"
+}
+````
+
+### **Test4** if date not found
+***
+
+**API**
+ localhost:4400/Green_Thumb/Volunteer/date/2024-06-01
+***
+  
+**Header**
+````
+Authorization    
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM2NDI2MywiZXhwIjoxNzE4MzY3ODYzfQ.0L5ms-cZv-zJVMugOg-UnX7Kl4K6GgcoFHKcc_qv9u8
+````
+**Response**
+````
+{
+    "message": "Volunteer not found"
+}
+````
+
+### **Test5** if invalid param
+***
+
+**API**
+ localhost:4400/Green_Thumb/Volunteer/date/h 
+***
+  
+**Header**
+````
+Authorization    
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM2NDI2MywiZXhwIjoxNzE4MzY3ODYzfQ.0L5ms-cZv-zJVMugOg-UnX7Kl4K6GgcoFHKcc_qv9u8
+````
+**Response**
+````
+{
+    "errors": [
+        {
+            "type": "field",
+            "value": "h",
+            "msg": "Date must be a valid ISO 8601 date",
+            "path": "Date",
+            "location": "params"
+        }
+    ]
+}
 ````
 
 
