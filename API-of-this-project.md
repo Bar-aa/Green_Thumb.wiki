@@ -3380,21 +3380,21 @@ localhost:4400/Green_Thumb/signin
   
 **Body**
 ````
-{
+
     {
     "usernameOrEmail": "ahmad",
     "password": "baraashel"
 }
-}
+
 
 ````
 **Response**
 ````
 {
- {
+ 
     "message": "Login successful",
     "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1hZEBleGFtcGxlLmNvbSIsInJvbGUiOiJtZW1iZXIiLCJpYXQiOjE3MTgzNjM2NjMsImV4cCI6MTcxODM2NzI2M30.YXV1ycIhR2wP3VMwWWi4bCfsZbuINX8nIQx1Rx9KUIs"
-}  
+ 
 }
 ````
 ### **Test3** if User volunteer
@@ -3448,7 +3448,7 @@ localhost:4400/Green_Thumb/signin
 }
 
 ````
-### **Test2** if User auther
+### **Test5** if User auther
 ***
 
 **API**
@@ -3471,6 +3471,194 @@ localhost:4400/Green_Thumb/signin
  {
     "message": "Login successful",
     "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im9tYXIiLCJlbWFpbCI6Im9tYXJAZXhhbXBsZS5jb20iLCJyb2xlIjoiYXV0aG9yIiwiaWF0IjoxNzE4MzY1MzEyLCJleHAiOjE3MTgzNjg5MTJ9.kshx73dFJr3a5f0iZeHXbnUYGjF0mfstMJ99sDezRhI"
+}
+
+````
+
+### 5.2. **POST Requst SignUP**
+ ### **Test1** if User member 
+***
+
+**API**
+localhost:4400/Green_Thumb/SignUp  
+***
+  
+**Body**
+````
+{
+    "username": "Tala",
+    "password": "12345678",
+    "email": "t@gmail.com",
+    "firstName": "Tala",
+    "lastName": "sawalha",
+    "role": "member"
+}
+
+
+````
+**Response**
+````
+{
+    "message": "User created successfully",
+    "userId": 20
+}
+````
+
+### **Test2** if User member
+***
+
+**API**
+localhost:4400/Green_Thumb/SignUp 
+***
+  
+**Body**
+````
+{
+    "username": "Hala",
+    "password": "12345678",
+    "email": "h@gmail.com",
+    "firstName": "Hala",
+    "lastName": "sawalha",
+    "role": "author"
+}
+
+````
+**Response**
+````
+{
+    "message": "User created successfully",
+    "userId": 21
+}
+````
+### **Test3** if User volunteer
+***
+
+**API**
+localhost:4400/Green_Thumb/SignUp
+***
+  
+**Body**
+````
+{
+    "username": "Ali",
+    "password": "12345678",
+    "email": "Ali@gmail.com",
+    "firstName": "Ali",
+    "lastName": "Yaseen",
+    "role": "volunteer",
+    "garden_id": 1,
+    "event_date": "2024-06-10T00:00:00.000Z",
+    "team": "Harvesting Team",
+    "name": "Ali",
+    "phone_number": "0599799160"
+}
+
+
+
+````
+**Response**
+````
+{
+    "message": "User created successfully",
+    "userId": 23
+}
+
+````
+### **Test4** if User Parteners
+***
+
+**API**
+localhost:4400/Green_Thumb/SignUp  
+***
+  
+**Body**
+````
+{
+    "username": "Seema",
+    "password": "12345678",
+    "email": "Seema@gmail.com",
+    "firstName": "seema",
+    "lastName": "Yaseen",
+    "role": "partner",
+    "name":"seema",
+    "description": "A local nursery offering a variety of plants and gardening supplies.",
+    "contact_info":"Seema@gmail.com"
+}
+
+
+````
+**Response**
+````
+{
+    "message": "User created successfully",
+    "userId": 24
+}
+
+````
+### **Test5** if Used email or username
+***
+
+**API**
+localhost:4400/Green_Thumb/SignUp 
+***
+  
+**Body**
+````
+{
+    "username": "Ali",
+    "password": "12345678",
+    "email": "w@gmail.com",
+    "firstName": "Ali",
+    "lastName": "Yaseen",
+    "role": "volunteer",
+    "garden_id": 1,
+    "event_date": "2024-06-10T00:00:00.000Z",
+    "team": "Harvesting Team",
+    "name": "Ali",
+    "phone_number": "0599799160"
+}
+
+````
+**Response**
+````
+
+ {
+    "message": "Username or email already exists"
+}
+
+````
+### **Test6** if Invalid Role
+***
+
+**API**
+localhost:4400/Green_Thumb/SignUp 
+***
+  
+**Body**
+````
+{
+    "username": "Seema",
+    "password": "12345678",
+    "email": "Seema@gmail.com",
+    "firstName": "seema",
+    "lastName": "Yaseen",
+    "role": "Admin"
+}
+
+````
+**Response**
+````
+
+ {
+    "errors": [
+        {
+            "type": "field",
+            "value": "Admin",
+            "msg": "Role must be one of partner, member, author, or volunteer",
+            "path": "role",
+            "location": "body"
+        }
+    ]
 }
 
 ````
