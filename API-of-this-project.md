@@ -1570,7 +1570,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
     ]
 }
 ````
-###  **Test5** if foregn key validation
+###  **Test5** invalid email
 ***
 
 **API**
@@ -1610,7 +1610,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
     ]
 }
 ````
-###  **Test6** if foregn key validation
+###  **Test6** if invalid name
 ***
 
 **API**
@@ -1651,19 +1651,289 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
     ]
 }
 ````
-////////////////////////////////////////////////////////////////////////////////////////////////////////
- # 2. VolunteerRoutes.js
-### 2.1. **Get Requst**
- ### **Test1** without token
+
+ # 3. KnowledgeRoute.js
+### 3.1. **Get Requst**
+ ### **Test1** if User admin 
 ***
 
 **API**
- localhost:4400/Green_Thumb/Volunteer    
+ localhost:4400/Green_Thumb/knowledgeSharing   
 ***
   
 **Header**
 ````
-empty       
+Authorization
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM3MzI5OSwiZXhwIjoxNzE4Mzc2ODk5fQ.sxrKmhge6KOYyr_GBBKwucTyzW5Ym1ZLUJ8IHjn-7Xs     
+
+````
+**Response**
+````
+[
+    {
+        "article_id": 1,
+        "title": "How to Grow Tomatoes",
+        "content": "Tomatoes need full sun and regular watering.",
+        "author_id": 5,
+        "created_at": "2024-06-14T06:00:00.000Z",
+        "updated_at": "2024-06-14T09:09:33.000Z"
+    },
+    {
+        "article_id": 2,
+        "title": "Cucumber Growing Tips",
+        "content": "Cucumbers thrive in warm weather.",
+        "author_id": 5,
+        "created_at": "2024-06-14T06:10:00.000Z",
+        "updated_at": "2024-06-14T09:09:38.000Z"
+    },
+    {
+        "article_id": 3,
+        "title": "Lettuce Care Guide",
+        "content": "Lettuce prefers cool weather.",
+        "author_id": 5,
+        "created_at": "2024-06-14T06:20:00.000Z",
+        "updated_at": "2024-06-14T09:09:41.000Z"
+    },
+    {
+        "article_id": 4,
+        "title": "Pepper Growing Tips",
+        "content": "Peppers need a lot of sunlight.",
+        "author_id": 13,
+        "created_at": "2024-06-14T06:30:00.000Z",
+        "updated_at": "2024-06-14T09:24:21.000Z"
+    },
+    {
+        "article_id": 5,
+        "title": "Carrot Cultivation",
+        "content": "Carrots grow best in loose soil.",
+        "author_id": 5,
+        "created_at": "2024-06-14T06:40:00.000Z",
+        "updated_at": "2024-06-14T06:40:00.000Z"
+    },
+    {
+        "article_id": 6,
+        "title": "Onion Growing Guide",
+        "content": "Onions require well-drained soil.",
+        "author_id": 14,
+        "created_at": "2024-06-14T06:50:00.000Z",
+        "updated_at": "2024-06-14T09:24:15.000Z"
+    },
+    {
+        "article_id": 7,
+        "title": "Potato Growing Tips",
+        "content": "Potatoes need well-drained soil.",
+        "author_id": 15,
+        "created_at": "2024-06-14T07:00:00.000Z",
+        "updated_at": "2024-06-14T09:23:44.000Z"
+    },
+    {
+        "article_id": 8,
+        "title": "Spinach Care Guide",
+        "content": "Spinach prefers cooler temperatures.",
+        "author_id": 18,
+        "created_at": "2024-06-14T07:10:00.000Z",
+        "updated_at": "2024-06-14T09:15:40.000Z"
+    },
+    {
+        "article_id": 9,
+        "title": "Broccoli Cultivation",
+        "content": "Broccoli requires rich, moist soil.",
+        "author_id": 19,
+        "created_at": "2024-06-14T07:20:00.000Z",
+        "updated_at": "2024-06-14T09:15:33.000Z"
+    }
+]
+````
+### **Test2** if User author 
+***
+
+**API**
+ localhost:4400/Green_Thumb/knowledgeSharing   
+***
+  
+**Header**
+````
+Authorization
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im9tYXIiLCJlbWFpbCI6Im9tYXJAZXhhbXBsZS5jb20iLCJyb2xlIjoiYXV0aG9yIiwiaWF0IjoxNzE4MzczMzY0LCJleHAiOjE3MTgzNzY5NjR9.fZdUBNKXF1M8MyDz2iJK0wFyYYRzvyeRLqm7LNQzoRE
+
+````
+**Response**
+````
+[
+    {
+        "article_id": 1,
+        "title": "How to Grow Tomatoes",
+        "content": "Tomatoes need full sun and regular watering.",
+        "author_id": 5,
+        "created_at": "2024-06-14T06:00:00.000Z",
+        "updated_at": "2024-06-14T09:09:33.000Z"
+    },
+    {
+        "article_id": 2,
+        "title": "Cucumber Growing Tips",
+        "content": "Cucumbers thrive in warm weather.",
+        "author_id": 5,
+        "created_at": "2024-06-14T06:10:00.000Z",
+        "updated_at": "2024-06-14T09:09:38.000Z"
+    },
+    {
+        "article_id": 3,
+        "title": "Lettuce Care Guide",
+        "content": "Lettuce prefers cool weather.",
+        "author_id": 5,
+        "created_at": "2024-06-14T06:20:00.000Z",
+        "updated_at": "2024-06-14T09:09:41.000Z"
+    },
+    {
+        "article_id": 4,
+        "title": "Pepper Growing Tips",
+        "content": "Peppers need a lot of sunlight.",
+        "author_id": 13,
+        "created_at": "2024-06-14T06:30:00.000Z",
+        "updated_at": "2024-06-14T09:24:21.000Z"
+    },
+    {
+        "article_id": 5,
+        "title": "Carrot Cultivation",
+        "content": "Carrots grow best in loose soil.",
+        "author_id": 5,
+        "created_at": "2024-06-14T06:40:00.000Z",
+        "updated_at": "2024-06-14T06:40:00.000Z"
+    },
+    {
+        "article_id": 6,
+        "title": "Onion Growing Guide",
+        "content": "Onions require well-drained soil.",
+        "author_id": 14,
+        "created_at": "2024-06-14T06:50:00.000Z",
+        "updated_at": "2024-06-14T09:24:15.000Z"
+    },
+    {
+        "article_id": 7,
+        "title": "Potato Growing Tips",
+        "content": "Potatoes need well-drained soil.",
+        "author_id": 15,
+        "created_at": "2024-06-14T07:00:00.000Z",
+        "updated_at": "2024-06-14T09:23:44.000Z"
+    },
+    {
+        "article_id": 8,
+        "title": "Spinach Care Guide",
+        "content": "Spinach prefers cooler temperatures.",
+        "author_id": 18,
+        "created_at": "2024-06-14T07:10:00.000Z",
+        "updated_at": "2024-06-14T09:15:40.000Z"
+    },
+    {
+        "article_id": 9,
+        "title": "Broccoli Cultivation",
+        "content": "Broccoli requires rich, moist soil.",
+        "author_id": 19,
+        "created_at": "2024-06-14T07:20:00.000Z",
+        "updated_at": "2024-06-14T09:15:33.000Z"
+    }
+]
+````
+### **Test3** if User partner
+***
+
+**API**
+ localhost:4400/Green_Thumb/knowledgeSharing   
+***
+  
+**Header**
+````
+Authorization
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImZhdGltYSIsImVtYWlsIjoiZmF0aW1hQGV4YW1wbGUuY29tIiwicm9sZSI6InBhcnRuZXIiLCJpYXQiOjE3MTgzNzM0MzUsImV4cCI6MTcxODM3NzAzNX0.iII-EOYVR3nT8HMioGCgZFx1BUg6OKqcRFcSLZzoUfw     
+
+````
+**Response**
+````
+[
+    {
+        "article_id": 1,
+        "title": "How to Grow Tomatoes",
+        "content": "Tomatoes need full sun and regular watering.",
+        "author_id": 5,
+        "created_at": "2024-06-14T06:00:00.000Z",
+        "updated_at": "2024-06-14T09:09:33.000Z"
+    },
+    {
+        "article_id": 2,
+        "title": "Cucumber Growing Tips",
+        "content": "Cucumbers thrive in warm weather.",
+        "author_id": 5,
+        "created_at": "2024-06-14T06:10:00.000Z",
+        "updated_at": "2024-06-14T09:09:38.000Z"
+    },
+    {
+        "article_id": 3,
+        "title": "Lettuce Care Guide",
+        "content": "Lettuce prefers cool weather.",
+        "author_id": 5,
+        "created_at": "2024-06-14T06:20:00.000Z",
+        "updated_at": "2024-06-14T09:09:41.000Z"
+    },
+    {
+        "article_id": 4,
+        "title": "Pepper Growing Tips",
+        "content": "Peppers need a lot of sunlight.",
+        "author_id": 13,
+        "created_at": "2024-06-14T06:30:00.000Z",
+        "updated_at": "2024-06-14T09:24:21.000Z"
+    },
+    {
+        "article_id": 5,
+        "title": "Carrot Cultivation",
+        "content": "Carrots grow best in loose soil.",
+        "author_id": 5,
+        "created_at": "2024-06-14T06:40:00.000Z",
+        "updated_at": "2024-06-14T06:40:00.000Z"
+    },
+    {
+        "article_id": 6,
+        "title": "Onion Growing Guide",
+        "content": "Onions require well-drained soil.",
+        "author_id": 14,
+        "created_at": "2024-06-14T06:50:00.000Z",
+        "updated_at": "2024-06-14T09:24:15.000Z"
+    },
+    {
+        "article_id": 7,
+        "title": "Potato Growing Tips",
+        "content": "Potatoes need well-drained soil.",
+        "author_id": 15,
+        "created_at": "2024-06-14T07:00:00.000Z",
+        "updated_at": "2024-06-14T09:23:44.000Z"
+    },
+    {
+        "article_id": 8,
+        "title": "Spinach Care Guide",
+        "content": "Spinach prefers cooler temperatures.",
+        "author_id": 18,
+        "created_at": "2024-06-14T07:10:00.000Z",
+        "updated_at": "2024-06-14T09:15:40.000Z"
+    },
+    {
+        "article_id": 9,
+        "title": "Broccoli Cultivation",
+        "content": "Broccoli requires rich, moist soil.",
+        "author_id": 19,
+        "created_at": "2024-06-14T07:20:00.000Z",
+        "updated_at": "2024-06-14T09:15:33.000Z"
+    }
+]
+````
+### **Test4** if without token 
+***
+
+**API**
+ localhost:4400/Green_Thumb/knowledgeSharing   
+***
+  
+**Header**
+````
+empty  
 
 ````
 **Response**
@@ -1672,3 +1942,4 @@ empty
     "message": "Access token required"
 }
 ````
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
