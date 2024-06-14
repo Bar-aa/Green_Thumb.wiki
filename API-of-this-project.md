@@ -4116,35 +4116,46 @@ empty
 ````
  # 8.ResourceRoute.js
 ### 8.1. **Get Requst**
-**API**localhost:4400/Green_thumb/resource
+**API** localhost:4400/Green_thumb/resource
 
 ### 8.2. **Get Requst resource_ByIdOwner**
-**API**localhost:4400/Green_Thumb/resource/1
+**API** localhost:4400/Green_Thumb/resource/1
 
 ### 8.3. **DELETE Requst**
-**API**localhost:4400/Green_Thumb/resource/2
+**API** localhost:4400/Green_Thumb/resource/2
 
 ### 8.4. **PUT Requst**
-**API**localhost:4400/Green_thumb/resource/3
+**API** localhost:4400/Green_thumb/resource/3
 
 ### 8.5. **POST Requst**
-**API**localhost:4400/Green_Thumb/resource
+**API** localhost:4400/Green_Thumb/resource
 
  # 9.PartenersRoute.js
 ### 9.1. **Get Requst**
+**API** localhost:4400/Green_Thumb/localpartner
 ### 9.2. **Get Requst ById**
+**API** localhost:4400/Green_Thumb/localpartner/20
 ### 9.3. **Get Requst By name**
+**API** localhost:4400/Green_Thumb/localpartner/name/Healthy Harvest
 ### 9.4. **DELETE Requst**
+**API** localhost:4400/Green_Thumb/localpartner/4
 ### 9.5. **PUT Requst**
+**API** localhost:4400/Green_Thumb/localpartner/8
 ### 9.6. **POST Requst**
+**API** localhost:4400/Green_Thumb/localpartner
  # 10.UsersRoute.js
 ### 10.1. **Get Requst**
+**API** localhost:4400/Green_Thumb/user
 ### 10.2. **Get Requst By name**
+**API** localhost:4400/Green_Thumb/user/Name/samaa
 ### 10.3. **Get Requst By ID**
+**API** localhost:4400/Green_Thumb/user/6
 ### 10.4. **DELETE Requst**
+**API** localhost:4400/Green_Thumb/user/1
 ### 10.5. **PUT Requst**
+**API** localhost:4400/Green_Thumb/user/5
 ### 10.6. **POST Requst**
-
+**API** localhost:4400/Green_Thumb/user
 
 
 
