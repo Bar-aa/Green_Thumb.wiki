@@ -98,22 +98,8 @@ This folder contains the server for all possible features, in which the process 
 ###      6.10. userPersistence.js
 ###      6.11. UserSignUpPersistence.js
 ###      6.12. VolunteerPersistence.js
-#  7. routes
-###      7.1. CropPlaning.js
-###      7.2. Crops.js
-###      7.3. EmailRoute.js
-###      7.4. gardensRouter.js
-###      7.5. KnowledgeRoute.js
-###      7.6. LocalPartnershipRoute.js
-###      7.7. PestRoute.js
-###      7.8. plotsRouter.js
-###      7.9. resourceRoute.js
-###      7.10. signRoute.js
-###      7.11. SoilInfoRoute.js
-###      7.12. userRoute.js
-###      7.13. VolunteerRoutes.js
-###      7.14. weatherRoute.js
-#  8. index file 
+
+#  7. index file 
 This code installs middleware for processing requests, routing, and error handling in an Express.js application. In order to handle API requests for user authentication and other features, it creates a connection to a database and specifies routes.
 
 Configuration of the Environment: The code loads environment variables from a.env file into process.env using the dotenv module. This enables the application to safely store and access sensitive data, including database credentials, API keys, and other configurations.
@@ -160,5 +146,15 @@ app.listen(PORT, () => {
     console.log(`Server started on Port ${PORT}`);
 });    
  ````
+#  8. env
+The setup of this repository is based on a variety of environment variables, which enables modification of important application settings. These variables are used to configure ports, create connections, specify the environment mode, and control security-related elements such as JSON Web Token (JWT) secrets.
 
+**Included Environment Variables:**
+DATABASE
+DATABASE_HOST
+DATABASE_USER
+DATABASE_PASSWORD
+JWT_SECRET
+SMTP_MAIL
+SMTP_PASSWORD
 
