@@ -1,10 +1,10 @@
 #  1. Crops.js
 ### 1.1. **Get Requst**
- ### **Test1**  //if User admin
+ ### **Test1**  if User admin
 ***
 
 **API**
- http://localhost:4400/Green_Thumb/crops    //Get All Crops 
+ http://localhost:4400/Green_Thumb/crops    
 ***
  
  
@@ -91,11 +91,11 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
 ]
 ````
 
- ### **Test2** //if User volunteer
+ ### **Test2** if User volunteer
 ***
 
 **API**
- http://localhost:4400/Green_Thumb/crops    //Get All Crops 
+ http://localhost:4400/Green_Thumb/crops     
 ***
   
 **Header**
@@ -109,11 +109,11 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhbWFhIiwiZW1haWwiOiJTYW1
     "message": "Access denied"
 }
 ````
-###  **Test3** //Without Token
+###  **Test3** Without Token
 ***
 
 **API**
- http://localhost:4400/Green_Thumb/crops    //Get All Crops 
+ http://localhost:4400/Green_Thumb/crops     
 ***
   
 **Header**
@@ -127,11 +127,11 @@ Empty
 }
 ````
 ### 1.2. **Get Requst By name item**
- ### **Test1** //if User admin
+ ### **Test1** if User admin
 ***
 
 **API**
- http://localhost:4400/Green_Thumb/Crops/Tomato   //Get Crops by name
+ http://localhost:4400/Green_Thumb/Crops/Tomato   
 ***
   
 **Header**
@@ -150,11 +150,11 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
     "activity": "active"
 }
 ````
-### **Test2** //if User admin but item not found
+### **Test2** if User admin but item not found
 ***
 
 **API**
- http://localhost:4400/Green_Thumb/Crops/Tomato   //Get Crops by name
+ http://localhost:4400/Green_Thumb/Crops/Tomato   
 ***
   
 **Header**
@@ -168,11 +168,11 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
     "message": "Crop not found"
 }
 ````
-### **Test3** //if User member
+### **Test3** if User member
 ***
 
 **API**
- http://localhost:4400/Green_Thumb/Crops/Tomato   //Get Crops by name
+ http://localhost:4400/Green_Thumb/Crops/Tomato  
 ***
   
 **Header**
@@ -191,11 +191,11 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1
     "activity": "active"
 }
 ````
-### **Test4** //if invalid param
+### **Test4** if invalid param
 ***
 
 **API**
-http://localhost:4400/Green_Thumb/Crops/1   //Get Crops by name
+http://localhost:4400/Green_Thumb/Crops/1  
 ***
   
 **Header**
@@ -242,7 +242,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
     "activity": "water"
 }
 ````
- ### **Test2** //if User member
+ ### **Test2** if User member
 ***
 
 **API**
@@ -274,7 +274,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1
     "activity": "water"
 }
 ````
-### **Test3** //if User volunteer
+### **Test3** if User volunteer
 ***
 
 **API**
@@ -302,7 +302,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhbWFhIiwiZW1haWwiOiJTYW1
     "message": "Access denied"
 }
 ````
-### **Test4** // Foregn key validation
+### **Test4** if Foregn key validation
 ***
 
 **API**
@@ -338,7 +338,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
     ]
 }
 ````
-### **Test5** // name validation
+### **Test5** if name validation
 ***
 
 **API**
@@ -377,7 +377,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
 }
 ````
 ### 1.3. **PUT Requst**
- ### **Test1** //if User admin
+ ### **Test1** if User admin
 ***
 
 **API**
@@ -403,7 +403,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
 ````
 true
 ````
- ### **Test2** //if User member
+ ### **Test2** if User member
 ***
 
 **API**
@@ -429,7 +429,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1
 ````
 true
 ````
-###  **Test3** //if User volunteer
+###  **Test3** if User volunteer
 ***
 
 **API**
@@ -457,7 +457,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhbWFhIiwiZW1haWwiOiJTYW1
     "message": "Access denied"
 }
 ````
-###  **Test4** //if name and foregn key validation 
+###  **Test4** if name and foregn key validation 
 ***
 
 **API**
@@ -501,7 +501,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1
 }
 ````
 
-### **Test5** //not found item 
+### **Test5** not found item 
 ***
 
 **API**
@@ -537,7 +537,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1
     ]
 }
 ````
-### **Test6** //invalid param
+### **Test6** if invalid param
 ***
 
 **API**
@@ -581,7 +581,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1
 }
 ````
 ### 1.3. **DELETE Requst**
- ### **Test1** //if User admin
+ ### **Test1** if User admin
 ***
 
 **API**
@@ -600,7 +600,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
     "message": "Crop deleted successfully"
 }
 ````
- ### **Test2** //if User member
+ ### **Test2** if User member
 ***
 
 **API**
@@ -619,7 +619,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1
     "message": "Crop deleted successfully"
 }
 ````
-### **Test3** //if User volunteer
+### **Test3** if User volunteer
 ***
 
 **API**
@@ -638,7 +638,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhbWFhIiwiZW1haWwiOiJTYW1
     "message": "Access denied"
 }
 ````
-### **Test4** //if item not found
+### **Test4** if item not found
 ***
 
 **API**
@@ -667,11 +667,11 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1
 ````
  # 2. VolunteerRoutes.js
 ### 2.1. **Get Requst**
- ### **Test1** //without token
+ ### **Test1** without token
 ***
 
 **API**
- localhost:4400/Green_Thumb/Volunteer    //Get All Volunteer
+ localhost:4400/Green_Thumb/Volunteer    
 ***
   
 **Header**
@@ -687,11 +687,11 @@ empty
 ````
 
 
- ### **Test2** //if User admin
+ ### **Test2** if User admin
 ***
 
 **API**
- localhost:4400/Green_Thumb/Volunteer  //Get All volunteer 
+ localhost:4400/Green_Thumb/Volunteer 
 ***
   
 **Header**
@@ -744,11 +744,11 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
     }
 ]
 ````
- ### **Test3** //if user volunteer 
+ ### **Test3** if user volunteer 
 ***
 
 **API**
- localhost:4400/Green_Thumb/Volunteer    //Get All Volunteer
+ localhost:4400/Green_Thumb/Volunteer   
 ***
   
 **Header**
@@ -801,11 +801,11 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhbWFhIiwiZW1haWwiOiJTYW1
     }
 ]
 ````
- ### **Test4** //if user member
+ ### **Test4** if user member
 ***
 
 **API**
- localhost:4400/Green_Thumb/Volunteer    //Get All Volunteer
+ localhost:4400/Green_Thumb/Volunteer    Get All Volunteer
 ***
   
 **Header**
@@ -820,11 +820,11 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1
 }
 ````
 
- ### **Test5** //author 
+ ### **Test5** if User author 
 ***
 
 **API**
- localhost:4400/Green_Thumb/Volunteer    //Get All Volunteer
+ localhost:4400/Green_Thumb/Volunteer   
 ***
   
 **Header**
@@ -839,7 +839,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1
     "message": "Access denied"
 }
 ````
-### 2.1. **Get Requst by date **
+### 2.1. **Get Requst by date**
  ### **Test1** if User admin
 ***
 
