@@ -1,4 +1,4 @@
- # 2.Get Requst weatherRoute.js
+ # 1.Get Requst weatherRoute.js
 
 **API**
  localhost:4400/Green_Thumb/weather/Nablus    
@@ -569,7 +569,7 @@ http://localhost:4400/Green_Thumb/SoilInfo/layers
     }
 }
 ````
-# 2.Get PestInfo Route.js
+# 3.Get PestInfo Route.js
 **API**
 http://localhost:4400/Green_Thumb/PestInfo/Aphid
 ***
