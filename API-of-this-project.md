@@ -1,1 +1,82 @@
-aaa
+# 1. Crops.js
+**Get Requst**
+http://localhost:4400/Green_Thumb/crops    //All Crops   
+# Header 
+Authorization 
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM2MTQzOSwiZXhwIjoxNzE4MzY1MDM5fQ.zN_K9d8WOUwY8UhTF7D-wNsqqXaZo6QH6EtvOzluMiY
+
+# Response
+[
+    {
+        "crop_id": 1,
+        "plot_id": 1,
+        "name": "Tomato",
+        "planting_date": "2024-02-29T22:00:00.000Z",
+        "expected_harvest_date": "2024-05-31T21:00:00.000Z",
+        "activity": "active"
+    },
+    {
+        "crop_id": 2,
+        "plot_id": 2,
+        "name": "Cucumber",
+        "planting_date": "2024-04-14T21:00:00.000Z",
+        "expected_harvest_date": "2024-07-14T21:00:00.000Z",
+        "activity": "active"
+    },
+    {
+        "crop_id": 3,
+        "plot_id": 3,
+        "name": "Lettuce",
+        "planting_date": "2024-05-09T21:00:00.000Z",
+        "expected_harvest_date": "2024-08-09T21:00:00.000Z",
+        "activity": "active"
+    },
+    {
+        "crop_id": 4,
+        "plot_id": 4,
+        "name": "Pepper",
+        "planting_date": "2024-03-19T22:00:00.000Z",
+        "expected_harvest_date": "2024-06-19T21:00:00.000Z",
+        "activity": "active"
+    },
+    {
+        "crop_id": 5,
+        "plot_id": 5,
+        "name": "Carrot",
+        "planting_date": "2024-03-31T22:00:00.000Z",
+        "expected_harvest_date": "2024-06-30T21:00:00.000Z",
+        "activity": "active"
+    },
+    {
+        "crop_id": 6,
+        "plot_id": 6,
+        "name": "Onion",
+        "planting_date": "2024-05-04T21:00:00.000Z",
+        "expected_harvest_date": "2024-08-04T21:00:00.000Z",
+        "activity": "active"
+    },
+    {
+        "crop_id": 7,
+        "plot_id": 7,
+        "name": "Potato",
+        "planting_date": "2024-03-24T22:00:00.000Z",
+        "expected_harvest_date": "2024-06-24T21:00:00.000Z",
+        "activity": "active"
+    },
+    {
+        "crop_id": 8,
+        "plot_id": 8,
+        "name": "Spinach",
+        "planting_date": "2024-04-09T22:00:00.000Z",
+        "expected_harvest_date": "2024-07-09T21:00:00.000Z",
+        "activity": "active"
+    },
+    {
+        "crop_id": 9,
+        "plot_id": 9,
+        "name": "Broccoli",
+        "planting_date": "2024-05-14T21:00:00.000Z",
+        "expected_harvest_date": "2024-08-14T21:00:00.000Z",
+        "activity": "active"
+    }
+]
