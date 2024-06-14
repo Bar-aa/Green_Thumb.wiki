@@ -1,5 +1,5 @@
 # 1. Crops.js
-**Get Requst**
+### 1.1. **Get Requst**
 http://localhost:4400/Green_Thumb/crops    //Get All Crops 
   
 **Header**
