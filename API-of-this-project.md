@@ -2145,7 +2145,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhbWFhIiwiZW1haWwiOiJTYW1
     }
 ]
 ````
-/////////////////////////////////////////////////////////////////////////////////////////////
+
 ### 3.4. **PUT Requst**
  ### **Test1** if User admin
 ***
@@ -2299,6 +2299,165 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im9tYXIiLCJlbWFpbCI6Im9tYXJ
             "value": 5,
             "msg": "Content must be a string",
             "path": "content",
+            "location": "body"
+        }
+    ]
+}
+````
+//////////////////////////////////////////////////////////////////////////////////////////////////
+### 3.5. **POST Requst**
+ ### **Test1** if User admin
+***
+
+**API**
+ localhost:4400/Green_Thumb/KnowledgeSharing
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM3NDQ0NiwiZXhwIjoxNzE4Mzc4MDQ2fQ.jvDrXvWv781vkXs5wChTkvJ9BRfrqGI7sNMPCi0bybc
+````
+**Body**
+````
+   {
+        "title": "Composting Basics",
+        "content": "Composting is a great way to recycle...",
+        "author_id": 2
+    }
+
+````
+**Response**
+````
+{
+    "id": 10,
+    "title": "Composting Basics",
+    "content": "Composting is a great way to recycle...",
+    "author_id": 2
+}
+````
+ ### **Test2** if User author 
+***
+
+**API**
+localhost:4400/Green_Thumb/KnowledgeSharing
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im9tYXIiLCJlbWFpbCI6Im9tYXJAZXhhbXBsZS5jb20iLCJyb2xlIjoiYXV0aG9yIiwiaWF0IjoxNzE4Mzc0NTgyLCJleHAiOjE3MTgzNzgxODJ9.PP7f5QbmvzBGJhVWJ6_XUT-3dSYCZJLYy4S9l_QRc-Q
+````
+**Body**
+````
+   {
+        "title": "Composting Basics",
+        "content": "Composting is a great way to recycle...",
+        "author_id": 4
+    }
+````
+**Response**
+````
+{
+    "id": 11,
+    "title": "Composting Basics",
+    "content": "Composting is a great way to recycle...",
+    "author_id": 4
+}
+````
+###  **Test3** if User member
+***
+
+**API**
+localhost:4400/Green_Thumb/KnowledgeSharing
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1hZEBleGFtcGxlLmNvbSIsInJvbGUiOiJtZW1iZXIiLCJpYXQiOjE3MTgzNzQ2MjUsImV4cCI6MTcxODM3ODIyNX0.LW-X6e5cBwhrgjb2jMoAjHUcyxaZHu9XckHV6ERWTtU
+````
+**Body**
+````
+{
+        "title": "Composting Basics",
+        "content": "Composting is a great way to recycle...",
+        "author_id": 4
+    }
+
+````
+**Response**
+````
+{
+    "message": "Access denied"
+}
+````
+###  **Test4** if foregn key validation 
+***
+
+**API**
+localhost:4400/Green_Thumb/KnowledgeSharing
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM2NDI2MywiZXhwIjoxNzE4MzY3ODYzfQ.0L5ms-cZv-zJVMugOg-UnX7Kl4K6GgcoFHKcc_qv9u8
+````
+**Body**
+````
+    {
+        "title": "Composting Basics",
+        "content": "Composting is a great way to recycle...",
+        "author_id": 20
+    }
+
+````
+**Response**
+````
+{
+    "errors": [
+        {
+            "type": "field",
+            "value": 20,
+            "msg": "Author ID does not exist in the database",
+            "path": "author_id",
+            "location": "body"
+        }
+    ]
+}
+````
+
+### **Test5** invalid title 
+***
+
+**API**
+localhost:4400/Green_Thumb/KnowledgeSharing
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM2NDI2MywiZXhwIjoxNzE4MzY3ODYzfQ.0L5ms-cZv-zJVMugOg-UnX7Kl4K6GgcoFHKcc_qv9u8
+````
+**Body**
+````
+{
+        "title": 1,
+        "content": "Composting is a great way to recycle...",
+        "author_id": 1
+    }
+
+````
+**Response**
+````
+{
+    "errors": [
+        {
+            "type": "field",
+            "value": 1,
+            "msg": "Title must be a string",
+            "path": "title",
             "location": "body"
         }
     ]
