@@ -209,3 +209,36 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
     "message": "Crop not found"
 }
 ````
+### 1.3. **POST Requst **
+ **Test1** //if User admin
+***
+
+**API**
+ http://localhost:4400/Green_Thumb/Crops 
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM2Mjc5NywiZXhwIjoxNzE4MzY2Mzk3fQ.TKtBe6yPxFcX-ca9Sb0NAAviE1CqcOzj0_Dfn4Mh9xg
+````
+**Body**
+````
+{
+    "plot_id": 2,
+    "name": "Hamza",
+    "planting_date": "2024-03-31T21:00:00.000Z",
+    "expected_harvest_date": "2024-06-14T21:00:00.000Z",
+    "activity": "water"
+}
+````
+**Response**
+````
+{
+    "plot_id": 2,
+    "name": "Hamza",
+    "planting_date": "2024-03-31T21:00:00.000Z",
+    "expected_harvest_date": "2024-06-14T21:00:00.000Z",
+    "activity": "water"
+}
+````
