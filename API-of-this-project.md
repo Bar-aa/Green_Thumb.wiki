@@ -3770,7 +3770,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
  
 }
 ````
-////////////////////////////////////////////////////////////////////////
+
  # 7. PloteRoute.js
 ### 7.1. **Get Requst**
  ### **Test1** get all plots (200 OK)
@@ -4114,6 +4114,27 @@ empty
     "message": "Access token required"
 }
 ````
+ # 8.ResourceRoute.js
+### 8.1. **Get Requst**
+### 8.2. **Get Requst resource_ByIdOwner**
+### 8.3. **DELETE Requst**
+### 8.4. **PUT Requst**
+### 8.5. **POST Requst**
+ # 9.PartenersRoute.js
+### 9.1. **Get Requst**
+### 9.2. **Get Requst ById**
+### 9.3. **Get Requst By name**
+### 9.4. **DELETE Requst**
+### 9.5. **PUT Requst**
+### 9.6. **POST Requst**
+ # 10.UsersRoute.js
+### 10.1. **Get Requst**
+### 10.2. **Get Requst By name**
+### 10.3. **Get Requst By ID**
+### 10.4. **DELETE Requst**
+### 10.5. **PUT Requst**
+### 10.6. **POST Requst**
+
 
 
 
