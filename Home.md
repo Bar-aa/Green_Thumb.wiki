@@ -36,4 +36,4 @@ It enables efficient database operations like CRUD (Create, Read, Update, Delete
 Postman is used for testing and documenting APIs.
 It facilitates API testing, debugging, and documentation. Allows for easy creation and sharing of API collections for collaborative development.
 ## Docker:
-allows developers to operate in standardized settings with local containers that supply your applications and services, streamlining the development lifecycle.
+Docker is integral to our project's infrastructure due to its ability to enhance portability, ensure consistency across development and production environments, and streamline deployment processes. By encapsulating our application and its dependencies into containers.
