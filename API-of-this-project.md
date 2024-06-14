@@ -4116,6 +4116,22 @@ empty
 ````
  # 8.ResourceRoute.js
 ### 8.1. **Get Requst**
+ ### **Test1** delete plot by it's id without token  (401Unauthorized)
+***
+
+**API**
+localhost:4400/Green_Thumb/Plots/9
+***
+  
+**Header**
+````
+empty
+````
+**Response**
+````
+{
+    "message": "Access token required"
+}
 ### 8.2. **Get Requst resource_ByIdOwner**
 ### 8.3. **DELETE Requst**
 ### 8.4. **PUT Requst**
