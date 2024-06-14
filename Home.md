@@ -12,26 +12,26 @@ Validation: Validation ensures incoming data meets specified criteria, improving
 Layered architectures facilitate easier scaling and maintenance. Each layer can be independently modified or replaced without affecting others, allowing for flexibility in adapting to changes in requirements or technology.
 ### Enhanced Testability:
 By separating concerns, each layer can be unit tested more effectively. For instance, services can be tested with mock data without needing to access the database directly.
-## Libraries
-### Express.js:
+# Libraries
+## Express.js:
 Express.js is used as the web application framework to handle routing, middleware, and HTTP requests.
 It's lightweight, fast, and well-suited for building APIs with Node.js. The middleware ecosystem simplifies handling requests and responses.
-### Cors:
+## Cors:
 Cors middleware allows cross-origin resource sharing, essential for handling requests from different origins.
 It enables your API to securely interact with client-side applications hosted on different domains.
-### Body-parser:
+## Body-parser:
 Body-parser middleware parses incoming request bodies in a middleware before handlers.
 It simplifies parsing of incoming request bodies and URL-encoded forms.
-### Express-validator:
+## Express-validator:
 Express-validator provides middleware for validating and sanitizing request data.
 It ensures incoming data conforms to specified constraints before processing, enhancing data integrity and security.
-### jsonwebtoken:
+## jsonwebtoken:
 jsonwebtoken is used for generating and verifying JSON web tokens (JWT) for user authentication.
 It provides secure authentication and authorization mechanisms, essential for protecting API endpoints.
-### MySQL:
+## MySQL:
 It enables efficient database operations like CRUD (Create, Read, Update, Delete) necessary for storing and retrieving application data. It's good for our application because of relationships.
 
-## Tools
-### Postman:
+# Tools
+## Postman:
 Postman is used for testing and documenting APIs.
 It facilitates API testing, debugging, and documentation. Allows for easy creation and sharing of API collections for collaborative development.
