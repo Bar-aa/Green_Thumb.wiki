@@ -3,7 +3,7 @@
  **test1**  //if User admin
 ***
 
-**API **
+**API**
  http://localhost:4400/Green_Thumb/crops    //Get All Crops  
  
 **Header**
