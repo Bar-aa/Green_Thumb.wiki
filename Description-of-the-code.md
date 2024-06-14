@@ -48,6 +48,9 @@ module.exports = {
 };
   ````
 #  4. Validation folder
+This folder was introduced, and it contains validation for every scenario conceivable.
+By confirming that the system, procedure, or product operates as anticipated and satisfies user expectations, validation proves that we "built the right thing."
+We used validation tools such as ## joi and ## express-validator to validate the incoming data and ensure it complies with the required formats and restrictions before processing.
 ###      4.1. **VolunteerValidation.js**
 ###      4.2. **userValidation.js**
 ###      4.3. **UserSignUpValidation.js**
