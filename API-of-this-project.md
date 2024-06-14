@@ -3,7 +3,8 @@
  **test1**  //if User admin
 ***
 
-http://localhost:4400/Green_Thumb/crops    //Get All Crops  
+**API **
+ http://localhost:4400/Green_Thumb/crops    //Get All Crops  
  
 **Header**
 ````
@@ -89,6 +90,8 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
 ````
 
  **test2** //if User volunteer
+***
+
 http://localhost:4400/Green_Thumb/crops   //Get All Crops 
   
 **Header**
