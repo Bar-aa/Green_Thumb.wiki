@@ -4079,10 +4079,9 @@ localhost:4400/Green_Thumb/Plots/1
 
 Authorization
 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImJhcmFhX2FkbWluIiwiZW1haWwiOiJzMTIwMjgxNjlAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM3NTA3MywiZXhwIjoxNzE4Mzc4NjczfQ.63k0AwRdMRVpPoCIQJyoWd-RzGKxW6sBqmLinD_CfKE
-
+````
 **Body**
 ````
-
 {
    
     "garden_id": 1,
