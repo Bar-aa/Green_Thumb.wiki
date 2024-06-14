@@ -839,7 +839,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1
     "message": "Access denied"
 }
 ````
-### 2.1. **Get Requst by date**
+### 2.2. **Get Requst by date**
  ### **Test1** if User admin
 ***
 
@@ -960,7 +960,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
 }
 ````
 
-### 2.1. **Get Requst get volunteer by id**
+### 2.3. **Get Requst get volunteer by id**
  ### **Test1** if User admin
 ***
 
@@ -1076,7 +1076,119 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhbWFhIiwiZW1haWwiOiJTYW1
     ]
 }
 ````
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+### 2.4. **Get Requst --get vlolunteer by name**
 
+ ### **Test1** if User admin
+***
+
+**API**
+localhost:4400/Green_Thumb/Volunteer/name/Samaa
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM2NDI2MywiZXhwIjoxNzE4MzY3ODYzfQ.0L5ms-cZv-zJVMugOg-UnX7Kl4K6GgcoFHKcc_qv9u8
+````
+**Response**
+````
+[
+    {
+        "volunteer_id": 3,
+        "user_id": 10,
+        "garden_id": 4,
+        "event_date": "2024-06-23T21:00:00.000Z",
+        "team": "Team E",
+        "email": "Samaa_vol@example.com",
+        "name": "Samaa",
+        "phone_number": "555-666-7777"
+    }
+]
+````
+ ### **Test2** if user volunteer 
+***
+
+**API**
+ localhost:4400/Green_Thumb/Volunteer/name/Samaa
+***
+  
+**Header**
+````
+Authorization      
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhbWFhIiwiZW1haWwiOiJTYW1hYUBleGFtcGxlLmNvbSIsInJvbGUiOiJ2b2x1bnRlZXIiLCJpYXQiOjE3MTgzNjM4NDIsImV4cCI6MTcxODM2NzQ0Mn0.a7RY7oxTpDghImbBg1apcKJ4kyBpawv3vpPjUDKPjpo
+````
+**Response**
+````
+[
+    {
+        "volunteer_id": 3,
+        "user_id": 10,
+        "garden_id": 4,
+        "event_date": "2024-06-23T21:00:00.000Z",
+        "team": "Team E",
+        "email": "Samaa_vol@example.com",
+        "name": "Samaa",
+        "phone_number": "555-666-7777"
+    }
+]
+````
+ ### **Test3** if user partener 
+***
+
+**API**
+ localhost:4400/Green_Thumb/Volunteer/name/Samaa
+***
+  
+**Header**
+````
+ Authorization    
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImZhdGltYSIsImVtYWlsIjoiZmF0aW1hQGV4YW1wbGUuY29tIiwicm9sZSI6InBhcnRuZXIiLCJpYXQiOjE3MTgzNjU3MzYsImV4cCI6MTcxODM2OTMzNn0.qMAm0rwkgEz7ztpAbsXLTRvf0pT42y-MgUDrHVl2JGI
+````
+**Response**
+````
+{
+    "message": "Access denied"
+}
+````
+
+ ### **Test4** if not found volunteer 
+***
+
+**API**
+ localhost:4400/Green_Thumb/Volunteer/name/salma
+***
+  
+**Header**
+````
+ Authorization    
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhbWFhIiwiZW1haWwiOiJTYW1hYUBleGFtcGxlLmNvbSIsInJvbGUiOiJ2b2x1bnRlZXIiLCJpYXQiOjE3MTgzNjM4NDIsImV4cCI6MTcxODM2NzQ0Mn0.a7RY7oxTpDghImbBg1apcKJ4kyBpawv3vpPjUDKPjpo     
+
+````
+**Response**
+````
+{
+    "message": "Volunteer not found"
+}
+````
+ ### **Test5** invalid param
+***
+
+**API**
+localhost:4400/Green_Thumb/Volunteer/name/1
+***
+  
+**Header**
+````
+ Authorization    
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhbWFhIiwiZW1haWwiOiJTYW1hYUBleGFtcGxlLmNvbSIsInJvbGUiOiJ2b2x1bnRlZXIiLCJpYXQiOjE3MTgzNjM4NDIsImV4cCI6MTcxODM2NzQ0Mn0.a7RY7oxTpDghImbBg1apcKJ4kyBpawv3vpPjUDKPjpo     
+
+````
+**Response**
+````
+{
+    "message": "Volunteer not found"
+}
+````
 
  
  
