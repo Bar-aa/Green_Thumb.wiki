@@ -64,5 +64,23 @@ We used validation tools such as **joi and express-validator** to validate the i
 ###      4.11. authorValidator.js
 ###      4.12. cropValidator.js
 ###      4.13. cropRotationValidator.js
-###      4.14.userValidator.js
-
+###      4.14. userValidator.js
+#  1. Services folder 
+###      4.1. CropPlaningService.js
+###      4.1. CropsService.js
+###      4.2. gardenService.js
+###      4.3. KnowledgeSharing.js
+###      4.4. LocalPartnership.js
+###      4.5. logout.js
+###      4.6. plotService.js
+###      4.7. resource.js
+###      4.8. roleHandlers.js
+###      4.9. token_generate.js
+###      4.10. user.js
+###      4.11. UserSignInServices.js
+###      4.12. UserSignUpServices.js
+###      4.13. verifictionEmailService.js
+###      4.14. Volunteer.js
+###      4.15. WeatherService.js
+###      4.16. SoilInfoService.js
+###      4.17. PestService.js
