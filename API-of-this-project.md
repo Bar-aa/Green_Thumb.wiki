@@ -2959,6 +2959,35 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1
     ] 
 }
 ````
+###  **Test4** if User auther
+***
 
+**API**
+ http://localhost:4400/Green_Thumb/Crop-rotations
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im9tYXIiLCJlbWFpbCI6Im9tYXJAZXhhbXBsZS5jb20iLCJyb2xlIjoiYXV0aG9yIiwiaWF0IjoxNzE4Mzc5NjgwLCJleHAiOjE3MTgzODMyODB9.slR6lUYH8rsj1WbINLhbUFOlOKJOoa1ga-F868HZEe4
+````
+**Body**
+````
+{
+       "plot_id": 2,
+        "current_crop_id": 2,
+        "previous_crop_id": 2,
+        "rotation_date": "2024-05-31T21:00:00.000Z"
+}
+
+````
+**Response**
+````
+
+ {
+    "message": "Access denied"
+}
+
+````
 
 
