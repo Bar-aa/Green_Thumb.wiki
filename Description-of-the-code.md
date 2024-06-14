@@ -50,18 +50,18 @@ module.exports = {
 #  4. Validation folder
 This folder was introduced, and it contains validation for every scenario conceivable.
 By confirming that the system, procedure, or product operates as anticipated and satisfies user expectations, validation proves that we "built the right thing."
-We used validation tools such as ## joi and ## express-validator to validate the incoming data and ensure it complies with the required formats and restrictions before processing.
-###      4.1. **VolunteerValidation.js**
-###      4.2. **userValidation.js**
-###      4.3. **UserSignUpValidation.js**
-###      4.4. **SignInValidation.js**
-###      4.5. **Resourcevalidation.js**
-###      4.6. **plotValidator.js**
-###      4.7. **partnersvalidation.js**
-###      4.8. **KnowledgeValidation.js**
-###      4.9. **gardenValidator.js**
-###      4.10. **EmailValidation.js**
-###      4.11. **userValidator.js**
-###      4.12. **cropValidator.js**
-###      4.13. **cropRotationValidator.js**
-###      4.14. **authorValidator.js**
+We used validation tools such as **joi and express-validator** to validate the incoming data and ensure it complies with the required formats and restrictions before processing.
+###      4.1. VolunteerValidation.js
+###      4.2. userValidation.js
+###      4.3. UserSignUpValidation.js
+###      4.4. SignInValidation.js
+###      4.5. Resourcevalidation.js
+###      4.6. plotValidator.js
+###      4.7. partnersvalidation.js
+###      4.8. KnowledgeValidation.js
+###      4.9. gardenValidator.js
+###      4.10. EmailValidation.js
+###      4.11. userValidator.js
+###      4.12. cropValidator.js
+###      4.13. cropRotationValidator.js
+###      4.14. authorValidator.js
