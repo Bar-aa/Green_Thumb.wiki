@@ -168,6 +168,44 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
     "message": "Crop not found"
 }
 ````
+**Test3** //if User member
+***
 
+**API**
+ http://localhost:4400/Green_Thumb/Crops/Tomato   //Get Crops by name
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1hZEBleGFtcGxlLmNvbSIsInJvbGUiOiJtZW1iZXIiLCJpYXQiOjE3MTgzNjE5MTUsImV4cCI6MTcxODM2NTUxNX0.wdzYVFXjdDLy6b_TnFOn5lrSMSC_fqvs98CqM0ZO7O0
+````
+**Response**
+````
+{
+    "crop_id": 1,
+    "plot_id": 1,
+    "name": "Tomato",
+    "planting_date": "2024-02-29T22:00:00.000Z",
+    "expected_harvest_date": "2024-05-31T21:00:00.000Z",
+    "activity": "active"
+}
+````
+**Test4** //if invalid param
+***
 
-
+**API**
+http://localhost:4400/Green_Thumb/Crops/1   //Get Crops by name
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM2NDI2MywiZXhwIjoxNzE4MzY3ODYzfQ.0L5ms-cZv-zJVMugOg-UnX7Kl4K6GgcoFHKcc_qv9u8
+````
+**Response**
+````
+{
+    "message": "Crop not found"
+}
+````
