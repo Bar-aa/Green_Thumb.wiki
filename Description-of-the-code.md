@@ -49,7 +49,7 @@ module.exports = {
   ````
 #  4. Validation folder
 This folder was introduced, and it contains validation for every scenario conceivable.
-By confirming that the system, procedure, or product operates as anticipated and satisfies user expectations, validation proves that we "built the right thing."
+By confirming that the system, procedure, or product operates as anticipated and satisfies user expectations
 We used validation tools such as **joi and express-validator** to validate the incoming data and ensure it complies with the required formats and restrictions before processing.
 ###      4.1. VolunteerValidation.js
 ###      4.2. userValidation.js
@@ -66,6 +66,7 @@ We used validation tools such as **joi and express-validator** to validate the i
 ###      4.13. cropRotationValidator.js
 ###      4.14. userValidator.js
 #  1. Services folder 
+This folder contains the server for all possible features, in which the process of receiving and processing the request takes place, as the status code, in the event of an error, calls for the persistance functions.
 ###      4.1. CropPlaningService.js
 ###      4.2. CropsService.js
 ###      4.3. gardenService.js
