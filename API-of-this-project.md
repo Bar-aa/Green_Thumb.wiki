@@ -4116,10 +4116,20 @@ empty
 ````
  # 8.ResourceRoute.js
 ### 8.1. **Get Requst**
+**API**localhost:4400/Green_thumb/resource
+
 ### 8.2. **Get Requst resource_ByIdOwner**
+**API**localhost:4400/Green_Thumb/resource/1
+
 ### 8.3. **DELETE Requst**
+**API**localhost:4400/Green_Thumb/resource/2
+
 ### 8.4. **PUT Requst**
+**API**localhost:4400/Green_thumb/resource/3
+
 ### 8.5. **POST Requst**
+**API**localhost:4400/Green_Thumb/resource
+
  # 9.PartenersRoute.js
 ### 9.1. **Get Requst**
 ### 9.2. **Get Requst ById**
