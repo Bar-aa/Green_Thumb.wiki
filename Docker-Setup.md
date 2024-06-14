@@ -1,3 +1,33 @@
+## Dockerfile
+The Dockerfile defines the environment for our Node.js application within a Docker container. Below is a simplified version of our Dockerfile:
+````
+# Use the official Node.js image
+FROM node:14
+
+# Set working directory
+WORKDIR /usr/src/app
+
+# Copy package.json and package-lock.json
+COPY package*.json ./
+
+# Install dependencies
+RUN npm install
+
+# Bundle app source
+COPY . .
+
+# Expose the port your app runs on
+EXPOSE 4400
+
+# Command to run your app
+CMD ["node", "index.js"]
+````
+### Overview
+The Dockerfile specifies how our Node.js application is built and configured in a Docker container. It starts with the official Node.js base image, sets the working directory, installs dependencies, copies application code, exposes the necessary port, and defines the command to start the application.
+
+### Next Steps
+Explore the [[Docker Compose Configuration](https://github.com/Bar-aa/Green_Thumb/wiki/Docker-Setup/docker-compose-configuration)] for details on configuring multiple containers with docker-compose.yml.
+
 ## Docker Compose Configuration
 ````version: '3.8'
 services:
