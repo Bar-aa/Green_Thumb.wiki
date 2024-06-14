@@ -1,11 +1,12 @@
 # 1. Crops.js
 **Get Requst**
 http://localhost:4400/Green_Thumb/crops    //All Crops   
-# Header 
+** Header** 
 Authorization 
 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM2MTQzOSwiZXhwIjoxNzE4MzY1MDM5fQ.zN_K9d8WOUwY8UhTF7D-wNsqqXaZo6QH6EtvOzluMiY
 
-# Response
+**Response**
+````
 [
     {
         "crop_id": 1,
@@ -80,3 +81,4 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
         "activity": "active"
     }
 ]
+````
