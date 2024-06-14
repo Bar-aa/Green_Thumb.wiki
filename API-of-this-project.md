@@ -3662,3 +3662,43 @@ localhost:4400/Green_Thumb/SignUp
 }
 
 ````
+### 5.3. **POST Requst Logout**
+ ### **Test1**  
+***
+
+**API**
+localhost:4400/Green_Thumb/logout
+***
+  
+**Header**
+````
+Authorization eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM4ODU5MSwiZXhwIjoxNzE4MzkyMTkxfQ.dPx8TOX-ISaIsxJf6c_E1XeD5IrlymKi9dFUDp5CzF8
+````
+**Response**
+````
+{
+    "message": "Logout successful"
+}
+````
+ ### **Test2**  
+***
+
+**API**
+localhost:4400/Green_Thumb/logout
+***
+  
+**Header**
+````
+Authorization 
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM4ODU5MSwiZXhwIjoxNzE4MzkyMTkxfQ.dPx8TOX-ISaIsxJf6c_E1XeD5IrlymKi9dFUDp5CzF8
+````
+**Response**
+````
+{
+    "message": "Token revoked"
+}
+````
+
+
+
+
