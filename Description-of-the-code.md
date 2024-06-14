@@ -65,23 +65,40 @@ We used validation tools such as **joi and express-validator** to validate the i
 ###      4.12. cropValidator.js
 ###      4.13. cropRotationValidator.js
 ###      4.14. userValidator.js
-#  1. Services folder 
+#  5. Services folder 
 This folder contains the server for all possible features, in which the process of receiving and processing the request takes place, as the status code, in the event of an error, calls for the persistance functions.
-###      4.1. CropPlaningService.js
-###      4.2. CropsService.js
-###      4.3. gardenService.js
-###      4.4. KnowledgeSharing.js
-###      4.5. LocalPartnership.js
-###      4.6. logout.js
-###      4.7. plotService.js
-###      4.8. resource.js
-###      4.9. roleHandlers.js
-###      4.10. token_generate.js
-###      4.11. user.js
-###      4.12. UserSignInServices.js
-###      4.13. UserSignUpServices.js
-###      4.14. verifictionEmailService.js
-###      4.15. Volunteer.js
-###      4.16. WeatherService.js
-###      4.17. SoilInfoService.js
-###      4.18. PestService.js
+###      5.1. CropPlaningService.js
+###      5.2. CropsService.js
+###      5.3. gardenService.js
+###      5.4. KnowledgeSharing.js
+###      5.5. LocalPartnership.js
+###      5.6. logout.js
+###      5.7. plotService.js
+###      5.8. resource.js
+###      5.9. roleHandlers.js
+###      5.10. token_generate.js
+###      5.11. user.js
+###      5.12. UserSignInServices.js
+###      5.13. UserSignUpServices.js
+###      5.14. verifictionEmailService.js
+###      5.15. Volunteer.js
+###      5.16. WeatherService.js
+###      5.17. SoilInfoService.js
+###      5.18. PestService.js
+#  6. Persistence folder 
+###      6.1. CropsConfig.js
+###      6.2. CropsPlaningPersistence.js
+###      6.3. EmailPresistance.js
+###      6.4. gardenPersistence.js
+###      6.5. KnowledgeConfig.js
+###      6.6. partnerpersistance.js
+###      6.7. plotPersistence.js
+###      6.8. resourcepresistence.js
+###      6.9. signinPersistence.js
+###      6.10. userPersistence.js
+###      6.11. UserSignUpPersistence.js
+###      6.12. VolunteerPersistence.js
+     
+
+
+
