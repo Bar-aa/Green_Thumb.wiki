@@ -210,7 +210,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
 }
 ````
 ### 1.3. **POST Requst**
-###  **Test1** //if User admin
+###  **Test1** if User admin
 ***
 
 **API**
