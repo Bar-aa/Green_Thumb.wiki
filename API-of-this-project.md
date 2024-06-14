@@ -126,3 +126,28 @@ Empty
     "message": "Access token required"
 }
 ````
+### 1.2. **Get Requst By name item**
+ **Test1** //if User admin
+***
+
+**API**
+ http://localhost:4400/Green_Thumb/Crops/Tomato   //Get Crops by name
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM2MTc1MCwiZXhwIjoxNzE4MzY1MzUwfQ.614dKKTuFnWvyM1ec5dD-dFQxpImIQY5phmi9sNp8ko
+````
+**Response**
+````
+{
+    "crop_id": 1,
+    "plot_id": 1,
+    "name": "Tomato",
+    "planting_date": "2024-02-29T22:00:00.000Z",
+    "expected_harvest_date": "2024-05-31T21:00:00.000Z",
+    "activity": "active"
+}
+````
+
