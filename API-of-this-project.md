@@ -376,6 +376,210 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
     ]
 }
 ````
+### 1.3.**PUT Requst**
+ **Test1** //if User admin
+***
+
+**API**
+ http://localhost:4400/Green_Thumb/Crops/3
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM2MzAyNCwiZXhwIjoxNzE4MzY2NjI0fQ.OImsAGjM7rVsZQbDBeF7S2myOCEVoiFdfsTCC35uOeY
+````
+**Body**
+````
+{
+    "plot_id": 2,
+    "name": "HI",
+    "planting_date": "2024-03-31T21:00:00.000Z",
+    "expected_harvest_date": "2024-06-14T21:00:00.000Z",
+    "activity": ""
+}
+````
+**Response**
+````
+true
+````
+ **Test2** //if User member
+***
+
+**API**
+ http://localhost:4400/Green_Thumb/Crops/3
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1hZEBleGFtcGxlLmNvbSIsInJvbGUiOiJtZW1iZXIiLCJpYXQiOjE3MTgzNjM2NjMsImV4cCI6MTcxODM2NzI2M30.YXV1ycIhR2wP3VMwWWi4bCfsZbuINX8nIQx1Rx9KUIs
+````
+**Body**
+````
+{
+    "plot_id": 2,
+    "name": "lamaa",
+    "planting_date": "2024-03-31T21:00:00.000Z",
+    "expected_harvest_date": "2024-06-14T21:00:00.000Z",
+    "activity": ""
+}
+````
+**Response**
+````
+true
+````
+ **Test3** //if User volunteer
+***
+
+**API**
+ http://localhost:4400/Green_Thumb/Crops/3
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhbWFhIiwiZW1haWwiOiJTYW1hYUBleGFtcGxlLmNvbSIsInJvbGUiOiJ2b2x1bnRlZXIiLCJpYXQiOjE3MTgzNjM4NDIsImV4cCI6MTcxODM2NzQ0Mn0.a7RY7oxTpDghImbBg1apcKJ4kyBpawv3vpPjUDKPjpo
+````
+**Body**
+````
+{
+    "plot_id": 2,
+    "name": "lamaa",
+    "planting_date": "2024-03-31T21:00:00.000Z",
+    "expected_harvest_date": "2024-06-14T21:00:00.000Z",
+    "activity": ""
+}
+````
+**Response**
+````
+{
+    "message": "Access denied"
+}
+````
+ **Test4** //if name and foregn key validation 
+***
+
+**API**
+ http://localhost:4400/Green_Thumb/Crops/3
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1hZEBleGFtcGxlLmNvbSIsInJvbGUiOiJtZW1iZXIiLCJpYXQiOjE3MTgzNjM5MjMsImV4cCI6MTcxODM2NzUyM30.TlGuUaHk_x_R-dLugdiXf8HD2oECq7jSfw_x0mz3eg4
+````
+**Body**
+````
+{
+    "plot_id": 20,
+    "name": 5,
+    "planting_date": "2024-03-31T21:00:00.000Z",
+    "expected_harvest_date": "2024-06-14T21:00:00.000Z",
+    "activity": ""
+}
+````
+**Response**
+````
+{
+    "errors": [
+        {
+            "type": "field",
+            "value": 20,
+            "msg": "Plot ID does not exist in the database",
+            "path": "plot_id",
+            "location": "body"
+        },
+        {
+            "type": "field",
+            "value": 5,
+            "msg": "Name must be a string",
+            "path": "name",
+            "location": "body"
+        }
+    ]
+}
+````
+
+**Test5** //not found item 
+***
+
+**API**
+ http://localhost:4400/Green_Thumb/Crops/20
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1hZEBleGFtcGxlLmNvbSIsInJvbGUiOiJtZW1iZXIiLCJpYXQiOjE3MTgzNjM5MjMsImV4cCI6MTcxODM2NzUyM30.TlGuUaHk_x_R-dLugdiXf8HD2oECq7jSfw_x0mz3eg4
+````
+**Body**
+````
+{
+    "plot_id": 20,
+    "name": 5,
+    "planting_date": "2024-03-31T21:00:00.000Z",
+    "expected_harvest_date": "2024-06-14T21:00:00.000Z",
+    "activity": ""
+}
+````
+**Response**
+````
+{
+    "errors": [
+        {
+            "type": "field",
+            "value": "20",
+            "msg": "Crop ID does not exist in the database",
+            "path": "cropID",
+            "location": "params"
+        }
+    ]
+}
+````
+**Test6** //invalid param
+***
+
+**API**
+ http://localhost:4400/Green_Thumb/Crops/k
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1hZEBleGFtcGxlLmNvbSIsInJvbGUiOiJtZW1iZXIiLCJpYXQiOjE3MTgzNjM5MjMsImV4cCI6MTcxODM2NzUyM30.TlGuUaHk_x_R-dLugdiXf8HD2oECq7jSfw_x0mz3eg4
+````
+**Body**
+````
+{
+    "plot_id": 1,
+    "name": "Onion",
+    "planting_date": "2024-03-31T21:00:00.000Z",
+    "expected_harvest_date": "2024-06-14T21:00:00.000Z",
+    "activity": ""
+}
+````
+**Response**
+````
+{
+    "errors": [
+        {
+            "type": "field",
+            "value": "k",
+            "msg": "Crop ID must be an integer",
+            "path": "cropID",
+            "location": "params"
+        },
+        {
+            "type": "field",
+            "value": "k",
+            "msg": "Crop ID does not exist in the database",
+            "path": "cropID",
+            "location": "params"
+        }
+    ]
+}
+````
 
 
 
