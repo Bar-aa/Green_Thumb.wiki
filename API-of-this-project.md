@@ -1275,10 +1275,155 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
     ]
 }
 ````
- /////////////////////////////////////////////////////////////////////////////////
- 
 
+ ### 2.6. **PUT Requst**
+ ### **Test1** if User admin
+***
 
+**API**
+localhost:4400/Green_Thumb/Volunteer/1
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM3MDU0NSwiZXhwIjoxNzE4Mzc0MTQ1fQ.U0v-82Jixzknz61gLxeuKdoDjOq_vHL_J9pdncFBBkA
+````
+**Body**
+````
+{
+  "user_id": 2,
+  "garden_id": 1,
+  "event_date": "2024-06-14",
+  "team": "Harvesting Team",
+  "email": "areej@gmail.com",
+  "name": "nancy",
+  "phone_number": "1234567890"
+}
+
+````
+**Response**
+````
+{
+    "message": "Volunteer updated successfully"
+}
+````
+ ### **Test2** if User partener
+***
+
+**API**
+ localhost:4400/Green_Thumb/Volunteer/1
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImZhdGltYSIsImVtYWlsIjoiZmF0aW1hQGV4YW1wbGUuY29tIiwicm9sZSI6InBhcnRuZXIiLCJpYXQiOjE3MTgzNzA2MTQsImV4cCI6MTcxODM3NDIxNH0.u3OVJIxUPbOUWCVD6ipDA2xa9PUKla_CRpnJE-GeWbI
+````
+**Body**
+````
+{
+  "user_id": 2,
+  "garden_id": 1,
+  "event_date": "2024-06-14",
+  "team": "Harvesting Team",
+  "email": "areej@gmail.com",
+  "name": "nancy",
+  "phone_number": "1234567890"
+}
+
+````
+**Response**
+````
+{
+    "message": "Access denied"
+}
+````
+###  **Test3** if foregn key validation
+***
+
+**API**
+ localhost:4400/Green_Thumb/Volunteer/1
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM3MDcwMSwiZXhwIjoxNzE4Mzc0MzAxfQ.HnwJaYvuBleVureeujFr_blrlryt8H2mEaYTVJ-lHfo
+````
+**Body**
+````
+{
+  "user_id": 30,
+  "garden_id": 1,
+  "event_date": "2024-06-14",
+  "team": "Harvesting Team",
+  "email": "areej@gmail.com",
+  "name": "nancy",
+  "phone_number": "1234567890"
+}
+
+````
+**Response**
+````
+{
+    "errors": [
+        {
+            "type": "field",
+            "value": 30,
+            "msg": "User ID does not exist in the database",
+            "path": "user_id",
+            "location": "body"
+        }
+    ]
+}
+````
+###  **Test4** if invalid email and name
+***
+
+**API**
+ localhost:4400/Green_Thumb/Volunteer/1
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM3MDcwMSwiZXhwIjoxNzE4Mzc0MzAxfQ.HnwJaYvuBleVureeujFr_blrlryt8H2mEaYTVJ-lHfo
+````
+**Body**
+````
+{
+  "user_id": 1,
+  "garden_id": 1,
+  "event_date": "2024-06-14",
+  "team": "Harvesting Team",
+  "email": "nancygmail.com",
+  "name": 5,
+  "phone_number": "1234567890"
+}
+
+````
+**Response**
+````
+{
+    "errors": [
+        {
+            "type": "field",
+            "value": "nancygmail.com",
+            "msg": "Email must be a valid email address",
+            "path": "email",
+            "location": "body"
+        },
+        {
+            "type": "field",
+            "value": 5,
+            "msg": "Name must be a string",
+            "path": "name",
+            "location": "body"
+        }
+    ]
+}
+````
 
 
 
