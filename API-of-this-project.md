@@ -960,7 +960,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
 }
 ````
 
-### 2.1. **Get Requst -- get volunteer by id-- **
+### 2.1. **Get Requst get volunteer by id**
  ### **Test1** if User admin
 ***
 
