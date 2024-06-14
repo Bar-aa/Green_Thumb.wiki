@@ -666,6 +666,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1
 }
 ````
 # 2. VolunteerRoutes.js
+### 2.1. **Get Requst**
  ### **Test1** //without token
 ***
 
@@ -838,7 +839,61 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1
     "message": "Access denied"
 }
 ````
+### 2.1. **Get Requst**
+ ### **Test1** if User admin
+***
 
+**API**
+ localhost:4400/Green_Thumb/Volunteer/date/2024-06-20   //Get  Volunteer by date
+***
+  
+**Header**
+````
+Authorization    
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM2NDI2MywiZXhwIjoxNzE4MzY3ODYzfQ.0L5ms-cZv-zJVMugOg-UnX7Kl4K6GgcoFHKcc_qv9u8
+````
+**Response**
+````
+[
+    {
+        "volunteer_id": 1,
+        "user_id": 3,
+        "garden_id": 1,
+        "event_date": "2024-06-19T21:00:00.000Z",
+        "team": "Team A",
+        "email": "khaled_vol@example.com",
+        "name": "khaled",
+        "phone_number": "123-456-7890"
+    }
+]
+````
+ ### **Test1** if User admin
+***
+
+**API**
+ localhost:4400/Green_Thumb/Volunteer/date/2024-06-20   //Get  Volunteer by date
+***
+  
+**Header**
+````
+Authorization    
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM2NDI2MywiZXhwIjoxNzE4MzY3ODYzfQ.0L5ms-cZv-zJVMugOg-UnX7Kl4K6GgcoFHKcc_qv9u8
+````
+**Response**
+````
+[
+    {
+        "volunteer_id": 1,
+        "user_id": 3,
+        "garden_id": 1,
+        "event_date": "2024-06-19T21:00:00.000Z",
+        "team": "Team A",
+        "email": "khaled_vol@example.com",
+        "name": "khaled",
+        "phone_number": "123-456-7890"
+    }
+]
+````
 
 
  
