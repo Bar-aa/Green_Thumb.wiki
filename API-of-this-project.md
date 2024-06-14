@@ -3979,7 +3979,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im1vbmEiLCJlbWFpbCI6Im1vbmF
 }
 ````
 ////////////////////////////////////////////////////////////////////////////////////
-### 7.2. **POST Requst**
+### 7.3. **POST Requst**
  ### **Test1** adding plot by volunteer (403Forbidden)
 ***
 
