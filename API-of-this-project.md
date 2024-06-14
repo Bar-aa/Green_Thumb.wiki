@@ -580,8 +580,91 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1
     ]
 }
 ````
+### 1.3.**DELETE Requst**
+ **Test1** //if User admin
+***
 
+**API**
+http://localhost:4400/Green_Thumb/Crops/11
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM2NDI2MywiZXhwIjoxNzE4MzY3ODYzfQ.0L5ms-cZv-zJVMugOg-UnX7Kl4K6GgcoFHKcc_qv9u8
+````
 
+**Response**
+````
+{
+    "message": "Crop deleted successfully"
+}
+````
+ **Test2** //if User member
+***
+
+**API**
+http://localhost:4400/Green_Thumb/Crops/10
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1hZEBleGFtcGxlLmNvbSIsInJvbGUiOiJtZW1iZXIiLCJpYXQiOjE3MTgzNjQzNzgsImV4cCI6MTcxODM2Nzk3OH0.ikLKh1mkl8rlOC6D_r_M87CpBe1Z19kP-JM9VTMthFQ
+````
+
+**Response**
+````
+{
+    "message": "Crop deleted successfully"
+}
+````
+**Test3** //if User volunteer
+***
+
+**API**
+http://localhost:4400/Green_Thumb/Crops/9
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhbWFhIiwiZW1haWwiOiJTYW1hYUBleGFtcGxlLmNvbSIsInJvbGUiOiJ2b2x1bnRlZXIiLCJpYXQiOjE3MTgzNjQ0OTIsImV4cCI6MTcxODM2ODA5Mn0.oMsC9PHpClmYjvaizV9ymqfj_dcx3wlEAWQS4n56gsE
+````
+
+**Response**
+````
+{
+    "message": "Access denied"
+}
+````
+**Test3** //if item not found
+***
+
+**API**
+http://localhost:4400/Green_Thumb/Crops/10
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1hZEBleGFtcGxlLmNvbSIsInJvbGUiOiJtZW1iZXIiLCJpYXQiOjE3MTgzNjQzNzgsImV4cCI6MTcxODM2Nzk3OH0.ikLKh1mkl8rlOC6D_r_M87CpBe1Z19kP-JM9VTMthFQ
+````
+
+**Response**
+````
+{
+    "errors": [
+        {
+            "type": "field",
+            "value": "10",
+            "msg": "Crop ID does not exist in the database",
+            "path": "cropID",
+            "location": "params"
+        }
+    ]
+}
+````
 
 
 
