@@ -47,4 +47,18 @@ module.exports = {
     authorizeRoles
 };
   ````
-#  3.Validation folder
+#  4.Validation folder
+    ### 4.1.**VolunteerValidation.js**
+    ### 4.2.**userValidation.js**
+    ### 4.3.**UserSignUpValidation.js**
+    ### 4.4.**SignInValidation.js**
+    ### 4.5.**Resourcevalidation.js**
+    ### 4.6.**plotValidator.js**
+    ### 4.7.**partnersvalidation.js**
+    ### 4.8.**KnowledgeValidation.js**
+    ### 4.9.**gardenValidator.js**
+    ### 4.10.**EmailValidation.js**
+    ### 4.11.**KnowledgeValidation.js**
+    ### 4.12.**cropValidator.js**
+    ### 4.13.**cropRotationValidator.js**
+    ### 4.14.**authorValidator.js**
