@@ -3346,7 +3346,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
     "message": "Invalid token"
 }
 ````
- # 5. KnowledgeRoute.js
+ # 5. Sign.js
 ### 5.1. **POST Requst SignIn**
  ### **Test1** if User admin 
 ***
