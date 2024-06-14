@@ -1942,7 +1942,7 @@ empty
     "message": "Access token required"
 }
 ````
-/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
 
 ### 3.2. **Get Requst --Get Knowledge by id**
  ### **Test1** if User admin 
@@ -2145,3 +2145,163 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhbWFhIiwiZW1haWwiOiJTYW1
     }
 ]
 ````
+/////////////////////////////////////////////////////////////////////////////////////////////
+### 3.4. **PUT Requst**
+ ### **Test1** if User admin
+***
+
+**API**
+ localhost:4400/Green_Thumb/KnowledgeSharing/2
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM3NTIzMywiZXhwIjoxNzE4Mzc4ODMzfQ.ql6F7aJb_GqYGwPEfor9xbMSljussWttMUSQj9e2S3Q
+````
+**Body**
+````
+{
+  "title": "Onion grow",
+  "content": "onion",
+  "author_id": 4
+}
+
+````
+**Response**
+````
+{
+    "message": "Knowledge updated successfully"
+}
+````
+ ### **Test2** if User author 
+***
+
+**API**
+localhost:4400/Green_Thumb/KnowledgeSharing/2
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im9tYXIiLCJlbWFpbCI6Im9tYXJAZXhhbXBsZS5jb20iLCJyb2xlIjoiYXV0aG9yIiwiaWF0IjoxNzE4Mzc1MzUzLCJleHAiOjE3MTgzNzg5NTN9.9gFY1f_thbsBbDuea0bnknsTaKQoILAq63XXRd-JNYA
+````
+**Body**
+````
+{
+  "title": "Onion grow",
+  "content": "onion",
+  "author_id": 4
+}
+````
+**Response**
+````
+{
+    "message": "Knowledge updated successfully"
+}
+````
+###  **Test3** if User volunteer
+***
+
+**API**
+localhost:4400/Green_Thumb/KnowledgeSharing/2
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhbWFhIiwiZW1haWwiOiJTYW1hYUBleGFtcGxlLmNvbSIsInJvbGUiOiJ2b2x1bnRlZXIiLCJpYXQiOjE3MTgzNzU1MjgsImV4cCI6MTcxODM3OTEyOH0.s5VddlaiiF9kAjZy8uWwymsEyha8CqfFagDP5clHsiY
+````
+**Body**
+````
+{
+  "title": "Onion grow",
+  "content": "onion",
+  "author_id": 4
+}
+````
+**Response**
+````
+{
+    "message": "Access denied"
+}
+````
+###  **Test4** if foregn key validation 
+***
+
+**API**
+localhost:4400/Green_Thumb/KnowledgeSharing/2
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im9tYXIiLCJlbWFpbCI6Im9tYXJAZXhhbXBsZS5jb20iLCJyb2xlIjoiYXV0aG9yIiwiaWF0IjoxNzE4Mzc1MzUzLCJleHAiOjE3MTgzNzg5NTN9.9gFY1f_thbsBbDuea0bnknsTaKQoILAq63XXRd-JNYA
+````
+**Body**
+````
+{
+  "title": "Onion grow",
+  "content": "onion",
+  "author_id": 20
+}
+
+````
+**Response**
+````
+{
+    "errors": [
+        {
+            "type": "field",
+            "value": 20,
+            "msg": "Author ID does not exist in the database",
+            "path": "author_id",
+            "location": "body"
+        }
+    ]
+}
+````
+
+### **Test5** invalid title and content
+***
+
+**API**
+ localhost:4400/Green_Thumb/KnowledgeSharing/2
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im9tYXIiLCJlbWFpbCI6Im9tYXJAZXhhbXBsZS5jb20iLCJyb2xlIjoiYXV0aG9yIiwiaWF0IjoxNzE4Mzc1MzUzLCJleHAiOjE3MTgzNzg5NTN9.9gFY1f_thbsBbDuea0bnknsTaKQoILAq63XXRd-JNYA
+````
+**Body**
+````
+{
+  "title": 5,
+  "content": 5,
+  "author_id": 4
+}
+
+````
+**Response**
+````
+{
+    "errors": [
+        {
+            "type": "field",
+            "value": 5,
+            "msg": "Title must be a string",
+            "path": "title",
+            "location": "body"
+        },
+        {
+            "type": "field",
+            "value": 5,
+            "msg": "Content must be a string",
+            "path": "content",
+            "location": "body"
+        }
+    ]
+}
+````
+
