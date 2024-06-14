@@ -3698,7 +3698,77 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
     "message": "Token revoked"
 }
 ````
+ # 6. Verification_EmailRoute.js
+### 6.1. **Get Requst verify-email **
 
 
+**API**
+localhost:4400/Green_Thumb/Email/verify-email
+***
+  
+**Body**
+````
+{
+  "email": "talamyaseen@gmail.com"
+ 
+}
+
+
+````
+**Header**
+````
+{
+ Authorization
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM5MjE3MywiZXhwIjoxNzE4Mzk1NzczfQ.ef2uwEY9te8_2MYo0lmlTujwWfTuroRoIYfFa8RNhPc
+ 
+}
+
+
+````
+**Response**
+````
+{
+
+    "msg": "Email verified successfully! "
+
+}
+````
+
+### 6.1. **Get Requst reset-password **
+
+**API**
+localhost:4400/Green_Thumb/Email/reset-password 
+***
+  
+**Body**
+````
+
+  {
+  "newPassword":"123456789"
+}
+
+
+
+````
+**Header**
+````
+{
+ Authorization
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM5MjE3MywiZXhwIjoxNzE4Mzk1NzczfQ.ef2uwEY9te8_2MYo0lmlTujwWfTuroRoIYfFa8RNhPc
+ 
+}
+
+
+````
+**Response**
+````
+{
+ 
+{
+    "msg": "New password sent successfully"
+}
+ 
+}
+````
 
 
