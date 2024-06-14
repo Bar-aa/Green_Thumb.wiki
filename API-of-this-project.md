@@ -3149,7 +3149,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1
 }
 }
 ````
-###  **Test4** if User partner
+###  **Test5** if User partner
 ***
 
 **API**
@@ -3176,6 +3176,35 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImZhdGltYSIsImVtYWlsIjoiZmF
 
 {
     "message": "Access denied"
+}
+````
+###  **Test6** if invalid token
+***
+
+**API**
+http://localhost:4400/Green_Thumb/Crop-rotations/1
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM2NDI2MywiZXhwIjoxNzE4MzY3ODYzfQ.0L5ms-cZv-zJVMugOg-UnX7Kl4K6GgcoFHKcc_qv9u8
+````
+**Body**
+````
+{
+        "plot_id": 1,
+        "current_crop_id": 1,
+        "previous_crop_id": 2,
+        "rotation_date": "2024-06-31T21:00:00.000Z"
+    }
+
+````
+**Response**
+````
+
+{
+    "message": "Invalid token"
 }
 ````
 
