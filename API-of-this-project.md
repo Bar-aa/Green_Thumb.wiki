@@ -1,6 +1,6 @@
 # 1. Crops.js
 ### 1.1. **Get Requst**
- **Test1**  //if User admin
+ ### **Test1**  //if User admin
 ***
 
 **API**
@@ -91,7 +91,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
 ]
 ````
 
- **Test2** //if User volunteer
+ ### **Test2** //if User volunteer
 ***
 
 **API**
@@ -109,7 +109,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhbWFhIiwiZW1haWwiOiJTYW1
     "message": "Access denied"
 }
 ````
- **Test3** //Without Token
+###  **Test3** //Without Token
 ***
 
 **API**
@@ -127,7 +127,7 @@ Empty
 }
 ````
 ### 1.2. **Get Requst By name item**
- **Test1** //if User admin
+ ### **Test1** //if User admin
 ***
 
 **API**
@@ -150,7 +150,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
     "activity": "active"
 }
 ````
-**Test2** //if User admin but item not found
+### **Test2** //if User admin but item not found
 ***
 
 **API**
@@ -168,7 +168,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
     "message": "Crop not found"
 }
 ````
-**Test3** //if User member
+### **Test3** //if User member
 ***
 
 **API**
@@ -191,7 +191,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1
     "activity": "active"
 }
 ````
-**Test4** //if invalid param
+### **Test4** //if invalid param
 ***
 
 **API**
@@ -210,7 +210,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
 }
 ````
 ### 1.3. **POST Requst**
- **Test1** //if User admin
+###  **Test1** //if User admin
 ***
 
 **API**
@@ -242,7 +242,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
     "activity": "water"
 }
 ````
- **Test2** //if User member
+ ### **Test2** //if User member
 ***
 
 **API**
@@ -274,7 +274,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1
     "activity": "water"
 }
 ````
-**Test3** //if User volunteer
+### **Test3** //if User volunteer
 ***
 
 **API**
@@ -302,7 +302,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhbWFhIiwiZW1haWwiOiJTYW1
     "message": "Access denied"
 }
 ````
-**Test4** // Foregn key validation
+### **Test4** // Foregn key validation
 ***
 
 **API**
@@ -338,7 +338,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
     ]
 }
 ````
-**Test5** // name validation
+### **Test5** // name validation
 ***
 
 **API**
@@ -377,7 +377,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
 }
 ````
 ### 1.3. **PUT Requst**
- **Test1** //if User admin
+ ### **Test1** //if User admin
 ***
 
 **API**
@@ -403,7 +403,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
 ````
 true
 ````
- **Test2** //if User member
+ ### **Test2** //if User member
 ***
 
 **API**
@@ -429,7 +429,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1
 ````
 true
 ````
- **Test3** //if User volunteer
+###  **Test3** //if User volunteer
 ***
 
 **API**
@@ -457,7 +457,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhbWFhIiwiZW1haWwiOiJTYW1
     "message": "Access denied"
 }
 ````
- **Test4** //if name and foregn key validation 
+###  **Test4** //if name and foregn key validation 
 ***
 
 **API**
@@ -501,7 +501,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1
 }
 ````
 
-**Test5** //not found item 
+### **Test5** //not found item 
 ***
 
 **API**
@@ -537,7 +537,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1
     ]
 }
 ````
-**Test6** //invalid param
+### **Test6** //invalid param
 ***
 
 **API**
@@ -581,7 +581,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1
 }
 ````
 ### 1.3. **DELETE Requst**
- **Test1** //if User admin
+ ### **Test1** //if User admin
 ***
 
 **API**
@@ -600,7 +600,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
     "message": "Crop deleted successfully"
 }
 ````
- **Test2** //if User member
+ ### **Test2** //if User member
 ***
 
 **API**
@@ -619,7 +619,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1
     "message": "Crop deleted successfully"
 }
 ````
-**Test3** //if User volunteer
+### **Test3** //if User volunteer
 ***
 
 **API**
@@ -638,7 +638,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhbWFhIiwiZW1haWwiOiJTYW1
     "message": "Access denied"
 }
 ````
-**Test3** //if item not found
+### **Test3** //if item not found
 ***
 
 **API**
@@ -665,6 +665,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1
     ]
 }
 ````
+# 1. VolunteerRoutes.js
 
 
 
