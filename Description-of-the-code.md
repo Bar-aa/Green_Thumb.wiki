@@ -61,7 +61,8 @@ We used validation tools such as **joi and express-validator** to validate the i
 ###      4.8. KnowledgeValidation.js
 ###      4.9. gardenValidator.js
 ###      4.10. EmailValidation.js
-###      4.11. userValidator.js
+###      4.11. authorValidator.js
 ###      4.12. cropValidator.js
 ###      4.13. cropRotationValidator.js
-###      4.14. authorValidator.js
+###      4.14.userValidator.js
+
