@@ -1,1 +1,1 @@
-**# 1-config folder**
+This is a description of the project and the codes contained in it
