@@ -3699,7 +3699,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
 }
 ````
  # 6. Verification_EmailRoute.js
-### 6.1. **Get Requst verify-email **
+### 6.1. **Get Requst verify-email** 
 
 
 **API**
@@ -3764,9 +3764,9 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
 ````
 {
  
-{
+
     "msg": "New password sent successfully"
-}
+
  
 }
 ````
