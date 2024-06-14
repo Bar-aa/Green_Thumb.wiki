@@ -2304,7 +2304,6 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im9tYXIiLCJlbWFpbCI6Im9tYXJ
     ]
 }
 ````
-//////////////////////////////////////////////////////////////////////////////////////////////////
 ### 3.5. **POST Requst**
  ### **Test1** if User admin
 ***
@@ -2463,4 +2462,108 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
     ]
 }
 ````
+### 3.6. **POST Requst**
+ ### **Test1** if User admin
+***
 
+**API**
+ localhost:4400/Green_Thumb/KnowledgeSharing/11
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM3NDkyNSwiZXhwIjoxNzE4Mzc4NTI1fQ.W9yRQovGa6gu9PFSLCqxuekXzqPOytS0G2W7uHfLMuo
+````
+
+**Response**
+````
+{
+    "message": "Knowledge deleted successfully"
+}
+````
+ ### **Test2** if User author 
+***
+
+**API**
+localhost:4400/Green_Thumb/KnowledgeSharing/10
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im9tYXIiLCJlbWFpbCI6Im9tYXJAZXhhbXBsZS5jb20iLCJyb2xlIjoiYXV0aG9yIiwiaWF0IjoxNzE4Mzc0OTgxLCJleHAiOjE3MTgzNzg1ODF9.itvemnzwFc4aLUr6ccu27CmaGnYlegj5FRbmjE1EQyY
+````
+
+**Response**
+````
+{
+    "message": "Knowledge deleted successfully"
+}
+````
+###  **Test3** if User member
+***
+
+**API**
+localhost:4400/Green_Thumb/KnowledgeSharing/9
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1hZEBleGFtcGxlLmNvbSIsInJvbGUiOiJtZW1iZXIiLCJpYXQiOjE3MTgzNzUxMDMsImV4cCI6MTcxODM3ODcwM30.6FtR3sXUQJO4pNsJ7QBg_7Cwxld-MS1Rckz-rrprfoo
+````
+
+**Response**
+````
+{
+    "message": "Access denied"
+}
+````
+###  **Test4** if not found
+***
+
+**API**
+localhost:4400/Green_Thumb/KnowledgeSharing/10
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im9tYXIiLCJlbWFpbCI6Im9tYXJAZXhhbXBsZS5jb20iLCJyb2xlIjoiYXV0aG9yIiwiaWF0IjoxNzE4Mzc0OTgxLCJleHAiOjE3MTgzNzg1ODF9.itvemnzwFc4aLUr6ccu27CmaGnYlegj5FRbmjE1EQyY
+````
+
+**Response**
+````
+{
+    "message": "Knowledge not found"
+}
+````
+
+### **Test5** invalid ID 
+***
+
+**API**
+localhost:4400/Green_Thumb/KnowledgeSharing/gh
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im9tYXIiLCJlbWFpbCI6Im9tYXJAZXhhbXBsZS5jb20iLCJyb2xlIjoiYXV0aG9yIiwiaWF0IjoxNzE4Mzc0OTgxLCJleHAiOjE3MTgzNzg1ODF9.itvemnzwFc4aLUr6ccu27CmaGnYlegj5FRbmjE1EQyY
+````
+
+**Response**
+````
+{
+    "errors": [
+        {
+            "type": "field",
+            "value": "gh",
+            "msg": "ID must be an integer",
+            "path": "id",
+            "location": "params"
+        }
+    ]
+}
+````
