@@ -3663,7 +3663,7 @@ localhost:4400/Green_Thumb/SignUp
 
 ````
 ### 5.3. **POST Requst Logout**
- ### **Test1**  
+ ### **Test1** success 
 ***
 
 **API**
@@ -3680,7 +3680,7 @@ Authorization eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZ
     "message": "Logout successful"
 }
 ````
- ### **Test2**  
+ ### **Test2**  fail Token revoked 
 ***
 
 **API**
