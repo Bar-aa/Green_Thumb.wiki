@@ -4133,26 +4133,7 @@ empty
     "message": "Access token required"
 }
 ````
- ### **Test2** delete plot by author or volunteer (403 Forbidden)
-***
 
-**API**
-localhost:4400/Green_Thumb/Plots/9
-***
-  
-**Header**
-````
-{
-Authorization
-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im1vbmEiLCJlbWFpbCI6Im1vbmFAZXhhbXBsZS5jb20iLCJyb2xlIjoidm9sdW50ZWVyIiwiaWF0IjoxNzE4MzcyNzg4LCJleHAiOjE3MTgzNzYzODh9.hGZv_ZTNURgWqNyrg1hQTUkPO5mH4ZjHrVB9Q_0Scsg
-}
-
-**Response**
-````
-{
-    "message": "Access denied"
-}
-````
 
 
 
