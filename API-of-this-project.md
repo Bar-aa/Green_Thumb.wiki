@@ -3900,7 +3900,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im1vbmEiLCJlbWFpbCI6Im1vbmF
 
 }
 ````
-### 7.1. **Get Requst by id **
+### 7.2. **Get Requst by id**
  ### **Test1** get plot without token(401 Unauthorized)
 ***
 
@@ -3978,5 +3978,183 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im1vbmEiLCJlbWFpbCI6Im1vbmF
     ]
 }
 ````
+////////////////////////////////////////////////////////////////////////////////////
+### 7.2. **POST Requst **
+ ### **Test1** adding plot by volunteer (403Forbidden)
+***
+
+**API**
+localhost:4400/Green_Thumb/Plots
+***
+  
+**Header**
+````
+{
+Authorization
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im1vbmEiLCJlbWFpbCI6Im1vbmFAZXhhbXBsZS5jb20iLCJyb2xlIjoidm9sdW50ZWVyIiwiaWF0IjoxNzE4MzcyNzg4LCJleHAiOjE3MTgzNzYzODh9.hGZv_ZTNURgWqNyrg1hQTUkPO5mH4ZjHrVB9Q_0Scsg
+}
+**Body**
+````
+
+{
+    "garden_id": 1,
+    "user_id": 1,
+    "plot_number": 5,
+    "size": "10*10"
+  }
+
+````
+**Response**
+````
+{
+    "message": "Access denied"
+}
+````
+
+### **Test2** create a new plot (201Created)
+***
+
+**API**
+localhost:4400/Green_Thumb/Plots
+***
+ **Header**
+````
+{
+ Authorization 
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImJhcmFhX2FkbWluIiwiZW1haWwiOiJzMTIwMjgxNjlAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM3NTA3MywiZXhwIjoxNzE4Mzc4NjczfQ.63k0AwRdMRVpPoCIQJyoWd-RzGKxW6sBqmLinD_CfKE
+}
+
+```` 
+**Body**
+````
+
+{
+    "garden_id": 1,
+    "user_id": 1,
+    "plot_number": 5,
+    "size": "10*10"
+  }
+
+````
+**Response**
+````
+{
+    "message": "Plot created successfully",
+    "plotId": 10
+}
+````
+### **Test3** adding new plots with wrong format of size (400 Bad Request )
+***
+
+**API**
+localhost:4400/Green_Thumb/Plots
+***
+ **Header**
+````
+{
+ Authorization 
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im1vbmEiLCJlbWFpbCI6Im1vbmFAZXhhbXBsZS5jb20iLCJyb2xlIjoidm9sdW50ZWVyIiwiaWF0IjoxNzE4MzcyNzg4LCJleHAiOjE3MTgzNzYzODh9.hGZv_ZTNURgWqNyrg1hQTUkPO5mH4ZjHrVB9Q_0Scsg
+}
+
+```` 
+**Body**
+````
+
+{
+    "garden_id": 1,
+    "user_id": 1,
+    "plot_number": 5,
+    "size": "10x10"
+  }
+
+````
+**Response**
+````
+{
+    "errors": [
+        {
+            "type": "field",
+            "value": "10x10",
+            "msg": "Size must be in the format \"width*height\"",
+            "path": "size",
+            "location": "body"
+        }
+    ]
+}
+````
+### 7.3. **PUT Requst **
+ ### **Test1** update a plot by id (200 OK)
+***
+
+**API**
+localhost:4400/Green_Thumb/Plots/1
+***
+  
+**Header**
+````
+{
+Authorization
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImJhcmFhX2FkbWluIiwiZW1haWwiOiJzMTIwMjgxNjlAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM3NTA3MywiZXhwIjoxNzE4Mzc4NjczfQ.63k0AwRdMRVpPoCIQJyoWd-RzGKxW6sBqmLinD_CfKE
+}
+**Body**
+````
+
+{
+   
+    "garden_id": 1,
+    "user_id": 1,
+    "plot_number": 7,
+    "size": "10*20"
+}
+````
+**Response**
+````
+{
+    "message": "Plot updated successfully"
+}
+````
+### 7.4. **DELETE Requst **
+ ### **Test1** delete plot by it's id without token  (401Unauthorized)
+***
+
+**API**
+localhost:4400/Green_Thumb/Plots/9
+***
+  
+**Header**
+````
+{
+empty
+}
+
+**Response**
+````
+{
+    "message": "Access token required"
+}
+````
+ ### **Test2** delete plot by author or volunteer (403 Forbidden)
+***
+
+**API**
+localhost:4400/Green_Thumb/Plots/9
+***
+  
+**Header**
+````
+{
+Authorization
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im1vbmEiLCJlbWFpbCI6Im1vbmFAZXhhbXBsZS5jb20iLCJyb2xlIjoidm9sdW50ZWVyIiwiaWF0IjoxNzE4MzcyNzg4LCJleHAiOjE3MTgzNzYzODh9.hGZv_ZTNURgWqNyrg1hQTUkPO5mH4ZjHrVB9Q_0Scsg
+}
+
+**Response**
+````
+{
+    "message": "Access denied"
+}
+````
+
+
+
 
 
