@@ -1,27 +1,27 @@
 ## Docker Compose Configuration
-`version: '3.8'`
-`services:`
-  `app:`
-    `build: .`
-    `ports:`
-      `- "4400:4400"`
-    `environment:`
-      `DATABASE_HOST: mysql`
-      `DATABASE_USER: root`
-      `DATABASE_PASSWORD: ''`
-      `DATABASE: greenthumb`
-    `depends_on:`
-      `- mysql`
+````version: '3.8'````
+````services:````
+  ````app:````
+    ````build: .````
+    ````ports:````
+      ````- "4400:4400"````
+    ````environment:````
+      ````DATABASE_HOST: mysql````
+      ````DATABASE_USER: root````
+      ````DATABASE_PASSWORD: ''````
+      ````DATABASE: greenthumb````
+    ````depends_on:````
+      ````- mysql````
 
-  `mysql:`
-    `image: mysql:5.7`
-    `environment:`
-      `MYSQL_ROOT_PASSWORD: root`
-      `MYSQL_DATABASE: greenthumb`
-    `ports:`
-      `- "3307:3306"`
-    `volumes:`
-      `- ./data:/var/lib/mysql  # Persist MySQL data`
+  ````mysql:````
+    ````image: mysql:5.7````
+    ````environment:````
+      ````MYSQL_ROOT_PASSWORD: root````
+      ````MYSQL_DATABASE: greenthumb````
+    ````ports:````
+      ````- "3307:3306"````
+    ````volumes:````
+      ````- ./data:/var/lib/mysql  # Persist MySQL data````
 ### Explanation
 The above Docker Compose configuration defines two services: app for the Node.js application and mysql for the MySQL database. It sets up ports for external access, environment variables for database connection details, and volumes for persistent data storage.
 
