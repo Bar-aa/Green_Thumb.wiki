@@ -665,7 +665,185 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1
     ]
 }
 ````
-# 1. VolunteerRoutes.js
+# 2. VolunteerRoutes.js
+ ### **Test1** //without token
+***
+
+**API**
+ localhost:4400/Green_Thumb/Volunteer    //Get All Volunteer
+***
+  
+**Header**
+````
+empty       
+
+````
+**Response**
+````
+{
+    "message": "Access token required"
+}
+````
+
+
+ ### **Test2** //if User admin
+***
+
+**API**
+ localhost:4400/Green_Thumb/Volunteer  //Get All volunteer 
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM2NTEwOCwiZXhwIjoxNzE4MzY4NzA4fQ.mfO98rT_ijhdhGAy_AxwXzTk3R_HPeDNkpgzrjzutLc
+````
+**Response**
+````
+[
+    {
+        "volunteer_id": 1,
+        "user_id": 3,
+        "garden_id": 1,
+        "event_date": "2024-06-19T21:00:00.000Z",
+        "team": "Team A",
+        "email": "khaled_vol@example.com",
+        "name": "khaled",
+        "phone_number": "123-456-7890"
+    },
+    {
+        "volunteer_id": 2,
+        "user_id": 9,
+        "garden_id": 2,
+        "event_date": "2024-06-20T21:00:00.000Z",
+        "team": "Team B",
+        "email": "mona_vol@example.com",
+        "name": "mona",
+        "phone_number": "098-765-4321"
+    },
+    {
+        "volunteer_id": 3,
+        "user_id": 10,
+        "garden_id": 4,
+        "event_date": "2024-06-23T21:00:00.000Z",
+        "team": "Team E",
+        "email": "Samaa_vol@example.com",
+        "name": "Samaa",
+        "phone_number": "555-666-7777"
+    },
+    {
+        "volunteer_id": 4,
+        "user_id": 11,
+        "garden_id": 5,
+        "event_date": "2024-06-24T21:00:00.000Z",
+        "team": "Team F",
+        "email": "Noor_vol@example.com",
+        "name": "Noor",
+        "phone_number": "888-999-0000"
+    }
+]
+````
+ ### **Test3** //if user volunteer 
+***
+
+**API**
+ localhost:4400/Green_Thumb/Volunteer    //Get All Volunteer
+***
+  
+**Header**
+````
+Authorization      
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhbWFhIiwiZW1haWwiOiJTYW1hYUBleGFtcGxlLmNvbSIsInJvbGUiOiJ2b2x1bnRlZXIiLCJpYXQiOjE3MTgzNjUxNzksImV4cCI6MTcxODM2ODc3OX0.T4Wsea_Qtq7A2ADc3pdUcMPpw7MAzt-XVq6KzRKBDnI
+````
+**Response**
+````
+[
+    {
+        "volunteer_id": 1,
+        "user_id": 3,
+        "garden_id": 1,
+        "event_date": "2024-06-19T21:00:00.000Z",
+        "team": "Team A",
+        "email": "khaled_vol@example.com",
+        "name": "khaled",
+        "phone_number": "123-456-7890"
+    },
+    {
+        "volunteer_id": 2,
+        "user_id": 9,
+        "garden_id": 2,
+        "event_date": "2024-06-20T21:00:00.000Z",
+        "team": "Team B",
+        "email": "mona_vol@example.com",
+        "name": "mona",
+        "phone_number": "098-765-4321"
+    },
+    {
+        "volunteer_id": 3,
+        "user_id": 10,
+        "garden_id": 4,
+        "event_date": "2024-06-23T21:00:00.000Z",
+        "team": "Team E",
+        "email": "Samaa_vol@example.com",
+        "name": "Samaa",
+        "phone_number": "555-666-7777"
+    },
+    {
+        "volunteer_id": 4,
+        "user_id": 11,
+        "garden_id": 5,
+        "event_date": "2024-06-24T21:00:00.000Z",
+        "team": "Team F",
+        "email": "Noor_vol@example.com",
+        "name": "Noor",
+        "phone_number": "888-999-0000"
+    }
+]
+````
+ ### **Test4** //if user member
+***
+
+**API**
+ localhost:4400/Green_Thumb/Volunteer    //Get All Volunteer
+***
+  
+**Header**
+````
+ Authorization    
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1hZEBleGFtcGxlLmNvbSIsInJvbGUiOiJtZW1iZXIiLCJpYXQiOjE3MTgzNjM2NjMsImV4cCI6MTcxODM2NzI2M30.YXV1ycIhR2wP3VMwWWi4bCfsZbuINX8nIQx1Rx9KUIs
+````
+**Response**
+````
+{
+    "message": "Access denied"
+}
+````
+
+ ### **Test5** //author 
+***
+
+**API**
+ localhost:4400/Green_Thumb/Volunteer    //Get All Volunteer
+***
+  
+**Header**
+````
+ Authorization    
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1hZEBleGFtcGxlLmNvbSIsInJvbGUiOiJtZW1iZXIiLCJpYXQiOjE3MTgzNjM2NjMsImV4cCI6MTcxODM2NzI2M30.YXV1ycIhR2wP3VMwWWi4bCfsZbuINX8nIQx1Rx9KUIs      
+
+````
+**Response**
+````
+{
+    "message": "Access denied"
+}
+````
+
+
+
+ 
+
+
 
 
 
