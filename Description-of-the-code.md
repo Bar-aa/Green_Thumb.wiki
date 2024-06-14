@@ -1,6 +1,6 @@
 This is a description of the project and the codes contained in it
 #  1. DataBase folder 
-  ### 1.1.**greenthumb.sql**
+  ### 1.1. **greenthumb.sql**
  which contains tables, relationships, etc.
 #  2. config folder
   ### 2.1. **dbconnection.js**
