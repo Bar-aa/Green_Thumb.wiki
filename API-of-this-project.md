@@ -376,7 +376,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
     ]
 }
 ````
-### 1.3. **PUT Requst**
+### 1.4. **PUT Requst**
  ### **Test1** if User admin
 ***
 
@@ -580,7 +580,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1
     ]
 }
 ````
-### 1.3. **DELETE Requst**
+### 1.5. **DELETE Requst**
  ### **Test1** if User admin
 ***
 
@@ -1076,7 +1076,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhbWFhIiwiZW1haWwiOiJTYW1
     ]
 }
 ````
-//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
 ### 2.4. **Get Requst --get vlolunteer by name**
 
  ### **Test1** if User admin
@@ -1190,7 +1190,92 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhbWFhIiwiZW1haWwiOiJTYW1
 }
 ````
 
- 
+### 1.5. **DELETE Requst**
+ ### **Test1** if User admin
+***
+
+**API**
+localhost:4400/Green_Thumb/Volunteer/11
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM3MDk0MSwiZXhwIjoxNzE4Mzc0NTQxfQ.VGhPeyFRkJHscHSj125_BPQ51Hy3_7xfj9DyamrggWI
+````
+
+**Response**
+````
+{
+    "message": "Volunteer deleted successfully"
+}
+````
+ ### **Test2** if User volunteer
+***
+
+**API**
+localhost:4400/Green_Thumb/Volunteer/11
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhbWFhIiwiZW1haWwiOiJTYW1hYUBleGFtcGxlLmNvbSIsInJvbGUiOiJ2b2x1bnRlZXIiLCJpYXQiOjE3MTgzNzEwMDMsImV4cCI6MTcxODM3NDYwM30.9cj-bI-RW2xi7UuKNrRbTT3GlrOPZrWuFs-EnNNntaQ
+````
+
+**Response**
+````
+{
+    "message": "Access denied"
+}
+````
+### **Test3** if volunteer not found
+***
+
+**API**
+localhost:4400/Green_Thumb/Volunteer/11
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM3MTA3MywiZXhwIjoxNzE4Mzc0NjczfQ.xn1FOAHEf20oYrG8p8_ZYqNJU6TMskz_emFJM3P8PmI
+````
+
+**Response**
+````
+{
+    "message": "Volunteer not found"
+}
+````
+### **Test4** if invaled param
+***
+
+**API**
+localhost:4400/Green_Thumb/Volunteer/hh
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM3MTA3MywiZXhwIjoxNzE4Mzc0NjczfQ.xn1FOAHEf20oYrG8p8_ZYqNJU6TMskz_emFJM3P8PmI
+````
+
+**Response**
+````
+{
+    "errors": [
+        {
+            "type": "field",
+            "value": "hh",
+            "msg": "Volunteer ID must be an integer",
+            "path": "id",
+            "location": "params"
+        }
+    ]
+}
+````
+ /////////////////////////////////////////////////////////////////////////////////
  
 
 
