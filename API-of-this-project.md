@@ -1426,5 +1426,230 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
 ````
 
 
+### 2.7. **POST Requst**
+ ### **Test1** if invalid token
+***
 
+**API**
+localhost:4400/Green_Thumb/Volunteer
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhbWFhIiwiZW1haWwiOiJTYW1hYUBleGFtcGxlLmNvbSIsInJvbGUiOiJ2b2x1bnRlZXIiLCJpYXQiOjE3MTgzNjM4NDIsImV4cCI6MTcxODM2NzQ0Mn0.a7RY7oxTpDghImbBg1apcKJ4kyBpawv3vpPjUDKPjpo
+````
+**Body**
+````
+{
+  "user_id": 1,
+  "garden_id": 1,
+  "event_date": "2024-06-10",
+  "team": "Harvesting Team",
+  "email": "alaa@gmail.com",
+  "name": "alaa",
+  "phone_number": "0599799160"
+}
+
+
+````
+**Response**
+````
+{
+    "message": "Invalid token"
+}
+````
+ ### **Test2** if User admain
+***
+
+**API**
+localhost:4400/Green_Thumb/Volunteer
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM2NDI2MywiZXhwIjoxNzE4MzY3ODYzfQ.0L5ms-cZv-zJVMugOg-UnX7Kl4K6GgcoFHKcc_qv9u8
+````
+**Body**
+````
+{
+  "user_id": 1,
+  "garden_id": 1,
+  "event_date": "2024-06-10",
+  "team": "Harvesting Team",
+  "email": "alaa@gmail.com",
+  "name": "alaa",
+  "phone_number": "0599799160"
+}
+
+
+````
+**Response**
+````
+{
+    "id": 7,
+    "user_id": 1,
+    "garden_id": 1,
+    "event_date": "2024-06-10T00:00:00.000Z",
+    "team": "Harvesting Team",
+    "email": "alaa@gmail.com",
+    "name": "alaa",
+    "phone_number": "0599799160"
+}
+````
+###  **Test3** if User Volunteer
+***
+
+**API**
+localhost:4400/Green_Thumb/Volunteer
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhbWFhIiwiZW1haWwiOiJTYW1hYUBleGFtcGxlLmNvbSIsInJvbGUiOiJ2b2x1bnRlZXIiLCJpYXQiOjE3MTgzNzQzMDUsImV4cCI6MTcxODM3NzkwNX0.4WNAvfuq3abO9VM5OJritRw9ufPeZwnTjeSr1TNRK6A
+````
+**Body**
+````
+{
+  "user_id": 1,
+  "garden_id": 1,
+  "event_date": "2024-06-10",
+  "team": "Harvesting Team",
+  "email": "alaa@gmail.com",
+  "name": "alaa",
+  "phone_number": "0599799160"
+}
+
+
+````
+**Response**
+````
+{
+    "message": "Access denied"
+}
+````
+###  **Test4** if foregn key validation
+***
+
+**API**
+ localhost:4400/Green_Thumb/Volunteer
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM2ODUxMiwiZXhwIjoxNzE4MzcyMTEyfQ.ou_UyPSBVYQBUShjoJRMXMj5skKoz-k4kIguUhpZVkw
+````
+**Body**
+````
+{
+  "user_id": 30,
+  "garden_id": 1,
+  "event_date": "2024-06-10",
+  "team": "Harvesting Team",
+  "email": "alaa@gmail.com",
+  "name": "alaa",
+  "phone_number": "0599799160"
+}
+
+
+````
+**Response**
+````
+{
+    "errors": [
+        {
+            "type": "field",
+            "value": 30,
+            "msg": "User ID does not exist in the database",
+            "path": "user_id",
+            "location": "body"
+        }
+    ]
+}
+````
+###  **Test5** if foregn key validation
+***
+
+**API**
+ localhost:4400/Green_Thumb/Volunteer
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM2ODUxMiwiZXhwIjoxNzE4MzcyMTEyfQ.ou_UyPSBVYQBUShjoJRMXMj5skKoz-k4kIguUhpZVkw
+````
+**Body**
+````
+{
+  "user_id": 1,
+  "garden_id": 1,
+  "event_date": "2024-06-10",
+  "team": "Harvesting Team",
+  "email": "alaagmail.com",
+  "name": "alaa",
+  "phone_number": "0599799160"
+}
+
+
+````
+**Response**
+````
+{
+    "errors": [
+        {
+            "type": "field",
+            "value": "alaagmail.com",
+            "msg": "Email must be a valid email address",
+            "path": "email",
+            "location": "body"
+        }
+    ]
+}
+````
+###  **Test6** if foregn key validation
+***
+
+**API**
+ localhost:4400/Green_Thumb/Volunteer
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM2ODUxMiwiZXhwIjoxNzE4MzcyMTEyfQ.ou_UyPSBVYQBUShjoJRMXMj5skKoz-k4kIguUhpZVkw
+````
+**Body**
+````
+{
+  "user_id": 1,
+  "garden_id": 1,
+  "event_date": "2024-06-10",
+  "team": "Harvesting Team",
+  "email": "alaa@gmail.com",
+  "name": 5,
+  "phone_number": "0599799160"
+}
+
+
+
+````
+**Response**
+````
+{
+    "errors": [
+        {
+            "type": "field",
+            "value": 5,
+            "msg": "Name must be a string",
+            "path": "name",
+            "location": "body"
+        }
+    ]
+}
+````
+////////////////////////////////////////////////////////////////////////////////////////////////////////
 
