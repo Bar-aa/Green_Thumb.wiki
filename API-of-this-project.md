@@ -242,3 +242,143 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
     "activity": "water"
 }
 ````
+ **Test2** //if User member
+***
+
+**API**
+ http://localhost:4400/Green_Thumb/Crops 
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1hZEBleGFtcGxlLmNvbSIsInJvbGUiOiJtZW1iZXIiLCJpYXQiOjE3MTgzNjI4ODAsImV4cCI6MTcxODM2NjQ4MH0.110wyHTfMrPkYKI1h9Ds6cvVwFXYxlyfIp2jBmYx0hk
+````
+**Body**
+````
+{
+    "plot_id": 2,
+    "name": "sali",
+    "planting_date": "2024-03-31T21:00:00.000Z",
+    "expected_harvest_date": "2024-06-14T21:00:00.000Z",
+    "activity": "water"
+}
+````
+**Response**
+````
+{
+    "plot_id": 2,
+    "name": "sali",
+    "planting_date": "2024-03-31T21:00:00.000Z",
+    "expected_harvest_date": "2024-06-14T21:00:00.000Z",
+    "activity": "water"
+}
+````
+**Test3** //if User volunteer
+***
+
+**API**
+ http://localhost:4400/Green_Thumb/Crops 
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhbWFhIiwiZW1haWwiOiJTYW1hYUBleGFtcGxlLmNvbSIsInJvbGUiOiJ2b2x1bnRlZXIiLCJpYXQiOjE3MTgzNjI5NjcsImV4cCI6MTcxODM2NjU2N30.iYglvLYVumOmavDsp5cm33iFH2jEEEp_2MKX5soSuac
+````
+**Body**
+````
+{
+    "plot_id": 2,
+    "name": "sali",
+    "planting_date": "2024-03-31T21:00:00.000Z",
+    "expected_harvest_date": "2024-06-14T21:00:00.000Z",
+    "activity": "water"
+}
+````
+**Response**
+````
+{
+    "message": "Access denied"
+}
+````
+**Test4** // Foregn key validation
+***
+
+**API**
+ http://localhost:4400/Green_Thumb/Crops 
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM2MzAyNCwiZXhwIjoxNzE4MzY2NjI0fQ.OImsAGjM7rVsZQbDBeF7S2myOCEVoiFdfsTCC35uOeY
+````
+**Body**
+````
+{
+    "plot_id": 15,
+    "name": "sali",
+    "planting_date": "2024-03-31T21:00:00.000Z",
+    "expected_harvest_date": "2024-06-14T21:00:00.000Z",
+    "activity": "water"
+}
+````
+**Response**
+````
+{
+    "errors": [
+        {
+            "type": "field",
+            "value": 15,
+            "msg": "Plot ID does not exist in the database",
+            "path": "plot_id",
+            "location": "body"
+        }
+    ]
+}
+````
+**Test5** // name validation
+***
+
+**API**
+ http://localhost:4400/Green_Thumb/Crops 
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM2MzAyNCwiZXhwIjoxNzE4MzY2NjI0fQ.OImsAGjM7rVsZQbDBeF7S2myOCEVoiFdfsTCC35uOeY
+````
+**Body**
+````
+
+    {
+    "plot_id": 1,
+    "name": 1,
+    "planting_date": "2024-03-31T21:00:00.000Z",
+    "expected_harvest_date": "2024-06-14T21:00:00.000Z",
+    "activity": "water"
+   }
+
+````
+**Response**
+````
+{
+    "errors": [
+        {
+            "type": "field",
+            "value": 1,
+            "msg": "Name must be a string",
+            "path": "name",
+            "location": "body"
+        }
+    ]
+}
+````
+
+
+
+
+
+
