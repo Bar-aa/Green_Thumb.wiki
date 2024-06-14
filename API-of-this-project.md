@@ -3,6 +3,7 @@
 http://localhost:4400/Green_Thumb/crops    //Get All Crops 
   
 **Header**
+//if admin
 ````
 Authorization 
 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM2MTQzOSwiZXhwIjoxNzE4MzY1MDM5fQ.zN_K9d8WOUwY8UhTF7D-wNsqqXaZo6QH6EtvOzluMiY
@@ -83,4 +84,20 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
         "activity": "active"
     }
 ]
+````
+
+### 1.2. **Get Requst**
+http://localhost:4400/Green_Thumb/crops   //Get All Crops 
+  
+**Header**
+//if volunteer
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhbWFhIiwiZW1haWwiOiJTYW1hYUBleGFtcGxlLmNvbSIsInJvbGUiOiJ2b2x1bnRlZXIiLCJpYXQiOjE3MTgzNjE1NDcsImV4cCI6MTcxODM2NTE0N30.DyY5LioGjYNZN6GQhw4Rs7j0769xKZbX7wZFtngJSBQ
+````
+**Response**
+````
+{
+    "message": "Access denied"
+}
 ````
