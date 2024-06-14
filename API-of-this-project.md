@@ -4107,9 +4107,7 @@ localhost:4400/Green_Thumb/Plots/9
   
 **Header**
 ````
-{
 empty
-}
 ````
 **Response**
 ````
