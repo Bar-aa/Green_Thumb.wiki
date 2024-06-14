@@ -18,4 +18,5 @@ By separating concerns, each layer can be unit tested more effectively. For inst
 Middleware like express.json(), bodyParser, and cors are configured to handle request parsing, JSON payload parsing, and CORS handling respectively.
 ###  Route Configuration: 
 Routes are organized under /Green_Thumb/..., directing requests to specific modules (localpartnerships, RouteKnowledge, etc.) that handle corresponding endpoints.
-###  Error Handling: A centralized error handling middleware ensures consistent error responses across the application, enhancing maintainability and user experience.
+###  Error Handling:
+A centralized error handling middleware ensures consistent error responses across the application, enhancing maintainability and user experience.
