@@ -3949,7 +3949,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im1vbmEiLCJlbWFpbCI6Im1vbmF
     "updated_at": "2024-06-14T05:14:52.000Z"
 }
 ````
-### **Test2** get Plot by ID that does not exist (404 Not Found)
+### **Test3** get Plot by ID that does not exist (404 Not Found)
 ***
 
 **API**
@@ -3979,7 +3979,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im1vbmEiLCJlbWFpbCI6Im1vbmF
 }
 ````
 ////////////////////////////////////////////////////////////////////////////////////
-### 7.2. **POST Requst **
+### 7.2. **POST Requst**
  ### **Test1** adding plot by volunteer (403Forbidden)
 ***
 
@@ -4082,7 +4082,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im1vbmEiLCJlbWFpbCI6Im1vbmF
     ]
 }
 ````
-### 7.3. **PUT Requst **
+### 7.3. **PUT Requst**
  ### **Test1** update a plot by id (200 OK)
 ***
 
@@ -4113,7 +4113,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImJhcmFhX2FkbWluIiwiZW1haWw
     "message": "Plot updated successfully"
 }
 ````
-### 7.4. **DELETE Requst **
+### 7.4. **DELETE Requst**
  ### **Test1** delete plot by it's id without token  (401Unauthorized)
 ***
 
