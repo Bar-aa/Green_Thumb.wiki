@@ -150,4 +150,21 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
     "activity": "active"
 }
 ````
+**Test2** //if User admin but item not found
+***
 
+**API**
+ http://localhost:4400/Green_Thumb/Crops/Tomato   //Get Crops by name
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM2MTc1MCwiZXhwIjoxNzE4MzY1MzUwfQ.614dKKTuFnWvyM1ec5dD-dFQxpImIQY5phmi9sNp8ko
+````
+**Response**
+````
+{
+    "message": "Crop not found"
+}
+````
