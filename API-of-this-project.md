@@ -3770,5 +3770,135 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
  
 }
 ````
+////////////////////////////////////////////////////////////////////////
+ # 5. PloteRoute.js
+### 5.1. **Get Requst **
+ ### **Test1** get all plots (200 OK)
+***
+
+**API**
+localhost:4400/Green_Thumb/Plots
+***
+  
+**Header**
+````
+{
+ Authorization eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im1vbmEiLCJlbWFpbCI6Im1vbmFAZXhhbXBsZS5jb20iLCJyb2xlIjoidm9sdW50ZWVyIiwiaWF0IjoxNzE4MzcyNzg4LCJleHAiOjE3MTgzNzYzODh9.hGZv_ZTNURgWqNyrg1hQTUkPO5mH4ZjHrVB9Q_0Scsg  
+}
+
+````
+**Response**
+````
+{
+  [
+    {
+        "plot_id": 1,
+        "garden_id": 1,
+        "user_id": 1,
+        "plot_number": 1,
+        "size": "10*10",
+        "created_at": "2024-06-14T05:14:52.000Z",
+        "updated_at": "2024-06-14T05:14:52.000Z"
+    },
+    {
+        "plot_id": 2,
+        "garden_id": 1,
+        "user_id": 2,
+        "plot_number": 2,
+        "size": "15*15",
+        "created_at": "2024-06-14T05:14:52.000Z",
+        "updated_at": "2024-06-14T05:14:52.000Z"
+    },
+    {
+        "plot_id": 3,
+        "garden_id": 2,
+        "user_id": 3,
+        "plot_number": 1,
+        "size": "20*20",
+        "created_at": "2024-06-14T05:14:52.000Z",
+        "updated_at": "2024-06-14T05:14:52.000Z"
+    },
+    {
+        "plot_id": 4,
+        "garden_id": 2,
+        "user_id": 4,
+        "plot_number": 2,
+        "size": "25*25",
+        "created_at": "2024-06-14T05:14:52.000Z",
+        "updated_at": "2024-06-14T05:14:52.000Z"
+    },
+    {
+        "plot_id": 5,
+        "garden_id": 3,
+        "user_id": 5,
+        "plot_number": 1,
+        "size": "30*30",
+        "created_at": "2024-06-14T05:14:52.000Z",
+        "updated_at": "2024-06-14T05:14:52.000Z"
+    },
+    {
+        "plot_id": 6,
+        "garden_id": 3,
+        "user_id": 6,
+        "plot_number": 2,
+        "size": "35*35",
+        "created_at": "2024-06-14T05:14:52.000Z",
+        "updated_at": "2024-06-14T05:14:52.000Z"
+    },
+    {
+        "plot_id": 7,
+        "garden_id": 4,
+        "user_id": 7,
+        "plot_number": 1,
+        "size": "40*40",
+        "created_at": "2024-06-14T05:20:52.000Z",
+        "updated_at": "2024-06-14T05:20:52.000Z"
+    },
+    {
+        "plot_id": 8,
+        "garden_id": 4,
+        "user_id": 8,
+        "plot_number": 2,
+        "size": "45*45",
+        "created_at": "2024-06-14T05:21:52.000Z",
+        "updated_at": "2024-06-14T05:21:52.000Z"
+    },
+    {
+        "plot_id": 9,
+        "garden_id": 5,
+        "user_id": 9,
+        "plot_number": 1,
+        "size": "50*50",
+        "created_at": "2024-06-14T05:22:52.000Z",
+        "updated_at": "2024-06-14T05:22:52.000Z"
+    }
+]
+}
+````
+
+### **Test2** get all plots (401 Unauthorized)
+***
+
+**API**
+localhost:4400/Green_Thumb/Plots
+***
+ **Header**
+````
+{
+ Authorization 
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im1vbmEiLCJlbWFpbCI6Im1vbmFAZXhhbXBsZS5jb20iLCJyb2xlIjoidm9sdW50ZWVyIiwiaWF0IjoxNzE4MzcyNzg4LCJleHAiOjE3MTgzNzYzODh9.hGZv_ZTNURgWqNyrg1hQTUkPO5mH4ZjHrVB9Q_0Scsg
+}
+
+```` 
+
+**Response**
+````
+{
+ 
+ 
+    "message": "Access token required"
+
+}
+````
 
 
