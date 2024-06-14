@@ -2989,5 +2989,194 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im9tYXIiLCJlbWFpbCI6Im9tYXJ
 }
 
 ````
+ ### 4.4. **PUT Requst**
+ ### **Test1** if User admin
+***
+
+**API**
+http://localhost:4400/Green_Thumb/Crop-rotations/5
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM3OTg3OSwiZXhwIjoxNzE4MzgzNDc5fQ.rR7VfSK_FMLCPX4zrJfAAo23nzcRSQ4VKXj2WnLRQMs
+````
+**Body**
+````
+    {
+        "plot_id": 1,
+        "current_crop_id": 1,
+        "previous_crop_id": 2,
+        "rotation_date": "2024-06-31T21:00:00.000Z"
+    }
+
+````
+**Response**
+````
+{
+    "id": "5",
+    "plot_id": 1,
+    "current_crop_id": 1,
+    "previous_crop_id": 2,
+    "rotation_date": "2024-07-01T21:00:00.000Z"
+}
+````
+ ### **Test2** if User member
+***
+
+**API**
+ http://localhost:4400/Green_Thumb/Crop-rotations/5
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1hZEBleGFtcGxlLmNvbSIsInJvbGUiOiJtZW1iZXIiLCJpYXQiOjE3MTgzNzk5NjQsImV4cCI6MTcxODM4MzU2NH0.vSgegfOnRDdf8k88zdRnQHydvcFiZPTf_mDyt3F0wPg
+````
+**Body**
+````
+{
+        "plot_id": 1,
+        "current_crop_id": 1,
+        "previous_crop_id": 2,
+        "rotation_date": "2024-06-31T21:00:00.000Z"
+    }
+````
+**Response**
+````
+{
+    "id": "5",
+    "plot_id": 1,
+    "current_crop_id": 1,
+    "previous_crop_id": 2,
+    "rotation_date": "2024-07-01T21:00:00.000Z"
+}
+````
+###  **Test3** if foregn key validation
+***
+
+**API**
+ http://localhost:4400/Green_Thumb/Crop-rotations/1
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1hZEBleGFtcGxlLmNvbSIsInJvbGUiOiJtZW1iZXIiLCJpYXQiOjE3MTgzNzk5NjQsImV4cCI6MTcxODM4MzU2NH0.vSgegfOnRDdf8k88zdRnQHydvcFiZPTf_mDyt3F0wPg
+````
+**Body**
+````
+{
+        "plot_id": 10,
+        "current_crop_id": 20,
+        "previous_crop_id": 30,
+        "rotation_date": "2024-06-31T21:00:00.000Z"
+    }
+
+````
+**Response**
+````
+{
+   {
+    "errors": [
+        {
+            "type": "field",
+            "value": 10,
+            "msg": "Plot ID does not exist in the database",
+            "path": "plot_id",
+            "location": "body"
+        },
+        {
+            "type": "field",
+            "value": 20,
+            "msg": "Crop ID does not exist in the database",
+            "path": "current_crop_id",
+            "location": "body"
+        },
+        {
+            "type": "field",
+            "value": 30,
+            "msg": "Crop ID does not exist in the database",
+            "path": "previous_crop_id",
+            "location": "body"
+        }
+    ]
+}
+}
+````
+###  **Test4** if invalid id
+***
+
+**API**
+http://localhost:4400/Green_Thumb/Crop-rotations/LL
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1hZEBleGFtcGxlLmNvbSIsInJvbGUiOiJtZW1iZXIiLCJpYXQiOjE3MTgzNzk5NjQsImV4cCI6MTcxODM4MzU2NH0.vSgegfOnRDdf8k88zdRnQHydvcFiZPTf_mDyt3F0wPg
+````
+**Body**
+````
+{
+        "plot_id": 1,
+        "current_crop_id": 1,
+        "previous_crop_id": 2,
+        "rotation_date": "2024-06-31T21:00:00.000Z"
+    }
+````
+**Response**
+````
+{
+{
+    "errors": [
+        {
+            "type": "field",
+            "value": "LL",
+            "msg": "Crop rotation ID must be an integer",
+            "path": "id",
+            "location": "params"
+        },
+        {
+            "type": "field",
+            "value": "LL",
+            "msg": "Crop Rotation ID does not exist in the database",
+            "path": "id",
+            "location": "params"
+        }
+    ]
+}
+}
+````
+###  **Test4** if User partner
+***
+
+**API**
+http://localhost:4400/Green_Thumb/Crop-rotations/1
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImZhdGltYSIsImVtYWlsIjoiZmF0aW1hQGV4YW1wbGUuY29tIiwicm9sZSI6InBhcnRuZXIiLCJpYXQiOjE3MTgzODAzNjYsImV4cCI6MTcxODM4Mzk2Nn0.zxzeJlcJ9gackEU1TU4wPFoYKah3CZNB7ZbbQWW12z4
+````
+**Body**
+````
+{
+        "plot_id": 1,
+        "current_crop_id": 1,
+        "previous_crop_id": 2,
+        "rotation_date": "2024-06-31T21:00:00.000Z"
+    }
+
+````
+**Response**
+````
+
+{
+    "message": "Access denied"
+}
+````
 
 
