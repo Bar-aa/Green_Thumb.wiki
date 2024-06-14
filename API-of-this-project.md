@@ -1,6 +1,6 @@
 # 1. Crops.js
 ### 1.1. **Get Requst**
- **test1**  //if User admin
+ **Test1**  //if User admin
 ***
 
 **API**
@@ -91,7 +91,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
 ]
 ````
 
- **test2** //if User volunteer
+ **Test2** //if User volunteer
 ***
 
 **API**
@@ -107,5 +107,22 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhbWFhIiwiZW1haWwiOiJTYW1
 ````
 {
     "message": "Access denied"
+}
+````
+ **Test3** //Without Token
+***
+
+**API**
+ http://localhost:4400/Green_Thumb/crops    //Get All Crops 
+***
+  
+**Header**
+````
+Empty    
+````
+**Response**
+````
+{
+    "message": "Access token required"
 }
 ````
