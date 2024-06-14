@@ -3771,8 +3771,8 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
 }
 ````
 ////////////////////////////////////////////////////////////////////////
- # 5. PloteRoute.js
-### 5.1. **Get Requst **
+ # 7. PloteRoute.js
+### 7.1. **Get Requst**
  ### **Test1** get all plots (200 OK)
 ***
 
@@ -3898,6 +3898,84 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im1vbmEiLCJlbWFpbCI6Im1vbmF
  
     "message": "Access token required"
 
+}
+````
+### 7.1. **Get Requst by id **
+ ### **Test1** get plot without token(401 Unauthorized)
+***
+
+**API**
+localhost:4400/Green_Thumb/Plots/1
+***
+  
+**Header**
+````
+{
+empty
+}
+
+````
+**Response**
+````
+{
+    "message": "Access token required"
+}
+````
+
+### **Test2** get a specific  plot by it's id (200OK)
+***
+
+**API**
+localhost:4400/Green_Thumb/Plots/1
+***
+ **Header**
+````
+{
+ Authorization 
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im1vbmEiLCJlbWFpbCI6Im1vbmFAZXhhbXBsZS5jb20iLCJyb2xlIjoidm9sdW50ZWVyIiwiaWF0IjoxNzE4MzcyNzg4LCJleHAiOjE3MTgzNzYzODh9.hGZv_ZTNURgWqNyrg1hQTUkPO5mH4ZjHrVB9Q_0Scsg
+}
+
+```` 
+
+**Response**
+````
+{
+    "plot_id": 1,
+    "garden_id": 1,
+    "user_id": 1,
+    "plot_number": 1,
+    "size": "10*10",
+    "created_at": "2024-06-14T05:14:52.000Z",
+    "updated_at": "2024-06-14T05:14:52.000Z"
+}
+````
+### **Test2** get Plot by ID that does not exist (404 Not Found)
+***
+
+**API**
+localhost:4400/Green_Thumb/Plots/20
+***
+ **Header**
+````
+{
+ Authorization 
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im1vbmEiLCJlbWFpbCI6Im1vbmFAZXhhbXBsZS5jb20iLCJyb2xlIjoidm9sdW50ZWVyIiwiaWF0IjoxNzE4MzcyNzg4LCJleHAiOjE3MTgzNzYzODh9.hGZv_ZTNURgWqNyrg1hQTUkPO5mH4ZjHrVB9Q_0Scsg
+}
+
+```` 
+
+**Response**
+````
+{
+    "errors": [
+        {
+            "type": "field",
+            "value": "20",
+            "msg": "Plot ID does not exist in the database",
+            "path": "id",
+            "location": "params"
+        }
+    ]
 }
 ````
 
