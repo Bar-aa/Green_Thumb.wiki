@@ -3207,5 +3207,142 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTI
     "message": "Invalid token"
 }
 ````
+### 4.5. **DELETE Requst**
+ ### **Test1** if User admin
+***
 
+**API**
+ http://localhost:4400/Green_Thumb/Crop-rotations/11
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM4MDY4OSwiZXhwIjoxNzE4Mzg0Mjg5fQ.EeHjtKIpJ-5__0Y9HkRqu1M9diSEasnoDUyLLB0t4yE
+````
 
+**Response**
+````
+{
+    "message": "Crop rotation deleted successfully"
+}
+````
+ ### **Test2** if User member
+***
+
+**API**
+http://localhost:4400/Green_Thumb/Crop-rotations/10
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1hZEBleGFtcGxlLmNvbSIsInJvbGUiOiJtZW1iZXIiLCJpYXQiOjE3MTgzODA3ODMsImV4cCI6MTcxODM4NDM4M30.-30pxKlu2KdYFwJkjuVn-FH5sQ9vQuUWezjAPt-XeJE
+````
+
+**Response**
+````
+{
+    "message": "Crop rotation deleted successfully"
+}
+````
+###  **Test3** if User volunteer
+***
+
+**API**
+http://localhost:4400/Green_Thumb/Crop-rotations/9
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhbWFhIiwiZW1haWwiOiJTYW1hYUBleGFtcGxlLmNvbSIsInJvbGUiOiJ2b2x1bnRlZXIiLCJpYXQiOjE3MTgzODA5MDQsImV4cCI6MTcxODM4NDUwNH0.iLlCvl3hdCXGIyTcKpL4nEkFOec3yEuQId_6q0UwG90
+````
+
+**Response**
+````
+{
+    "message": "Access denied"
+}
+````
+###  **Test4** if not found
+***
+
+**API**
+http://localhost:4400/Green_Thumb/Crop-rotations/10
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1hZEBleGFtcGxlLmNvbSIsInJvbGUiOiJtZW1iZXIiLCJpYXQiOjE3MTgzODA3ODMsImV4cCI6MTcxODM4NDM4M30.-30pxKlu2KdYFwJkjuVn-FH5sQ9vQuUWezjAPt-XeJE
+````
+
+**Response**
+````
+{
+    "errors": [
+        {
+            "type": "field",
+            "value": "10",
+            "msg": "Crop Rotation ID does not exist in the database",
+            "path": "id",
+            "location": "params"
+        }
+    ]
+}
+````
+
+### **Test5** invalid ID 
+***
+
+**API**
+http://localhost:4400/Green_Thumb/Crop-rotations/D
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1hZEBleGFtcGxlLmNvbSIsInJvbGUiOiJtZW1iZXIiLCJpYXQiOjE3MTgzODA3ODMsImV4cCI6MTcxODM4NDM4M30.-30pxKlu2KdYFwJkjuVn-FH5sQ9vQuUWezjAPt-XeJE
+````
+
+**Response**
+````
+{
+    "errors": [
+        {
+            "type": "field",
+            "value": "D",
+            "msg": "Crop rotation ID must be an integer",
+            "path": "id",
+            "location": "params"
+        },
+        {
+            "type": "field",
+            "value": "D",
+            "msg": "Crop Rotation ID does not exist in the database",
+            "path": "id",
+            "location": "params"
+        }
+    ]
+}
+````
+### **Test6** invalid token 
+***
+
+**API**
+http://localhost:4400/Green_Thumb/Crop-rotations/9
+***
+  
+**Header**
+````
+Authorization       
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM2NDI2MywiZXhwIjoxNzE4MzY3ODYzfQ.0L5ms-cZv-zJVMugOg-UnX7Kl4K6GgcoFHKcc_qv9u8
+````
+
+**Response**
+````
+{
+    "message": "Invalid token"
+}
+````
