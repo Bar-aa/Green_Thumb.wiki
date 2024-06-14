@@ -114,33 +114,30 @@ This folder contains the server for all possible features, in which the process 
 ###      7.13. VolunteerRoutes.js
 ###      7.14. weatherRoute.js
 #  8. index file 
-The Express.js application that this code creates is configured with middleware to handle requests, routing, and error handling. It creates an API connection, specifies routes for managing user authentication requests, and does other necessary operations.
-The code loads environment variables from a.env file into process.env using the dotenv module. This enables the safe storage and retrieval of private data within the application, including database credentials, API keys, and other parameters.
-Require() calls are used in the code to import required modules, including body-parser, cors, and express. In order to enable cross-origin resource sharing (CORS), parse request bodies, and construct and configure the Express.js application, these modules are necessary.
-Database Connection: From./config/dbconnection, a database connection configuration is imported by the code. It's possible that this file has code for using a library like sequelize or mongoose to connect to the database.
-Express App Setup: The code calls express() and assigns the result to the variable app, initializing an Express.js application. App is then used to apply middleware functions to the application.CORS, URL-encoded body processing, and JSON parsing are handled via use().
-Route Setup: The code mounts route handlers under the /APIS prefix using app.use() after importing them from./routes/userRoute. Accordingly, routes specified in userRoute will be reachable via the /APIS URL address.
-middleware for handling errors: To capture errors that arise throughout the request-response cycle, a middleware function for handling errors is constructed using app.use(). This intermediateware
+This code installs middleware for processing requests, routing, and error handling in an Express.js application. In order to handle API requests for user authentication and other features, it creates a connection to a database and specifies routes.
 
+Configuration of the Environment: The code loads environment variables from a.env file into process.env using the dotenv module. This enables the application to safely store and access sensitive data, including database credentials, API keys, and other configurations.
+
+Dependencies: require() declarations are used in the code to import required modules like body-parser, cors, and express. These modules are necessary for parsing request bodies, enabling cross-origin resource sharing (CORS), and constructing and configuring the Express.js application.
+
+Database Connection: From./config/dbconnection, a database connection configuration is imported by the code. It's possible that this file has code for using a library like sequelize or mongoose to connect to the database.
+
+Express App Setup: The code calls express() and assigns the result to the variable app, initializing an Express.js application. App is then used to apply middleware functions to the application.CORS, URL-encoded body processing, and JSON parsing are handled via use().
+
+Route Setup: The code uses app.use() to mount route handlers under the  /Green_Thumb prefix . This implies that the /Green_Thumb URL path will allow access to routes defined in userRoute.
+
+Error Handling Middleware: To capture any issues that arise throughout the request-response cycle, an error handling middleware function is established using app.use(). The HTTP status code and error message are set by this middleware function, which then provides a JSON response including the error details. It accepts errors as parameters.
+
+
+Server Start: Using app, the code watches port 4400 for incoming HTTP requests.listen(). A message stating that the server is up and running and listening on port 4400 is logged to the console after the server begins successfully.
+
+**For Example:**
 ````
 const express = require("express");
 const cors = require("cors");
 require('dotenv').config(); 
 const bodyParser = require("body-parser");
-const cropsRotations = require('./routes/CropPlaning');
 const RouteKnowledge = require('./routes/KnowledgeRoute');
-const gardensRouter = require('./routes/gardensRouter');
-const plotsr = require('./routes/plotsRouter');
-const signRoutes = require('./routes/signRoute');
-const usersRoute=require('./routes/userRoute');
-const resource=require('./routes/resourceRoute');
-const localpartnerships=require('./routes/LocalPartnershipRoute');
-const crops = require('./routes/Crops');
-const RouteVolunteers=require('./routes/VolunteerRoutes');
-const weather=require('./routes/weatherRoute');
-const SoilInfo=require('./routes/SoilInfoRoute');
-const PestInfo=require('./routes/PestRoute');
-const RouteEmail=require('./routes/EmailRoute');
 // Middleware
 const app = express(); 
 app.use(express.json());
@@ -148,20 +145,7 @@ app.use(bodyParser.json());
 app.use(bodyParser.urlencoded({extended:true}));
 app.use(cors());
 // Routes
-app.use('/Green_Thumb/localpartner', localpartnerships);
 app.use('/Green_Thumb/KnowledgeSharing', RouteKnowledge);
-app.use('/Green_Thumb/user', usersRoute);
-app.use('/Green_Thumb/', signRoutes);
-app.use('/Green_Thumb/Gardens', gardensRouter);
-app.use('/Green_Thumb/weather', weather);
-app.use('/Green_Thumb/Crops', crops);
-app.use('/Green_Thumb/Crop-rotations', cropsRotations);
-app.use('/Green_Thumb/Plots', plotsr);
-app.use('/Green_Thumb/Volunteer', RouteVolunteers);
-app.use('/Green_Thumb/resource',resource);
-app.use('/Green_Thumb/SoilInfo', SoilInfo);
-app.use('/Green_Thumb/PestInfo', PestInfo);
-app.use('/Green_Thumb/Email',RouteEmail);
 // Error handling middleware
 app.use((err, req, res, next) => {
     err.statusCode = err.statusCode || 500;
@@ -170,7 +154,6 @@ app.use((err, req, res, next) => {
         message: err.message,
     });
 });
-
 // Start the server
 const PORT = process.env.PORT || 4400; // Use the PORT environment variable or default to 4400
 app.listen(PORT, () => {
