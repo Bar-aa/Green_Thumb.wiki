@@ -2055,3 +2055,93 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWFkIiwiZW1haWwiOiJhaG1
     "message": "Knowledge item not found"
 }
 ````
+### 3.3. **Get Requst --Get Knowledge by title**
+ ### **Test1** if User admin 
+***
+
+**API**
+localhost:4400/Green_Thumb/KnowledgeSharing/title/Onion Growing Guide
+***
+  
+**Header**
+````
+Authorization
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFyZWVqIiwiZW1haWwiOiJzMTIwMjg5NThAc3R1Lm5hamFoLmVkdSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTcxODM3MzkwOCwiZXhwIjoxNzE4Mzc3NTA4fQ.z56hJAyYTjtG-FVwJGtndHvjgNSbNnOG9L6x9RRpo7U
+
+````
+**Response**
+````
+[
+    {
+        "article_id": 6,
+        "title": "Onion Growing Guide",
+        "content": "Onions require well-drained soil.",
+        "author_id": 14,
+        "created_at": "2024-06-14T06:50:00.000Z",
+        "updated_at": "2024-06-14T09:24:15.000Z"
+    }
+]
+````
+### **Test2** if  invaled title
+***
+
+**API**
+ localhost:4400/Green_Thumb/KnowledgeSharing/title/5   
+***
+  
+**Header**
+````
+Authorization
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhbWFhIiwiZW1haWwiOiJTYW1hYUBleGFtcGxlLmNvbSIsInJvbGUiOiJ2b2x1bnRlZXIiLCJpYXQiOjE3MTgzNzQwMjAsImV4cCI6MTcxODM3NzYyMH0.uGFDTd9f6IHO7DaHrrjFjNb60dufv6-2NIEuPLpVSH8
+
+````
+**Response**
+````
+{
+    "message": "Knowledge item not found"
+}
+````
+### **Test3** if not found 
+***
+
+**API**
+localhost:4400/Green_Thumb/KnowledgeSharing/title/Onion Growing 
+***
+  
+**Header**
+````
+Authorization
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhbWFhIiwiZW1haWwiOiJTYW1hYUBleGFtcGxlLmNvbSIsInJvbGUiOiJ2b2x1bnRlZXIiLCJpYXQiOjE3MTgzNzQwMjAsImV4cCI6MTcxODM3NzYyMH0.uGFDTd9f6IHO7DaHrrjFjNb60dufv6-2NIEuPLpVSH8   
+````
+**Response**
+````
+{
+    "message": "Knowledge item not found"
+}
+````
+### **Test4** if User volunteer 
+***
+
+**API**
+localhost:4400/Green_Thumb/KnowledgeSharing/title/Onion Growing Guide   
+***
+  
+**Header**
+````
+Authorization
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhbWFhIiwiZW1haWwiOiJTYW1hYUBleGFtcGxlLmNvbSIsInJvbGUiOiJ2b2x1bnRlZXIiLCJpYXQiOjE3MTgzNzQwMjAsImV4cCI6MTcxODM3NzYyMH0.uGFDTd9f6IHO7DaHrrjFjNb60dufv6-2NIEuPLpVSH8
+
+````
+**Response**
+````
+[
+    {
+        "article_id": 6,
+        "title": "Onion Growing Guide",
+        "content": "Onions require well-drained soil.",
+        "author_id": 14,
+        "created_at": "2024-06-14T06:50:00.000Z",
+        "updated_at": "2024-06-14T09:24:15.000Z"
+    }
+]
+````
