@@ -63,7 +63,12 @@ The above Docker Compose configuration defines two services: app for the Node.js
 
 ## Usage Instructions
 ### Build and Start Containers:
-docker-compose up --build
+docker-compose build
+docker-compose up 
+You have to wait for the mysql to been read, so if the app stoped, try to run the app after one minute from docker desktop.
+Or you can use:
+docker-compose up mysql
+docker-compose up app
 ### Access Your Application:
 Once containers are running, access your Node.js application at http://localhost:4400.
 ## Integration at Home
