@@ -4,10 +4,15 @@ GreenThumb is a platform designed to promote urban gardening, sustainable living
 ## Layered Architecture
 ### Separation of Concerns:
 Middleware: Middleware for athunrcation and athrization
+
 Routes: Routes (/Green_Thumb/...) define endpoints and route requests to appropriate controllers or services based on the URL path.
+
 Services: Services encapsulate business logic and interact with persistence layers. They ensure that the application remains cohesive and that business rules are enforced uniformly.
+
 Persistence: Persistence layers (persistence folder) handle database interactions and encapsulate database-specific operations, ensuring separation between data access and business logic.
+
 Validation: Validation ensures incoming data meets specified criteria, improving data quality and security.
+
 ### Scalability and Maintainability:
 Layered architectures facilitate easier scaling and maintenance. Each layer can be independently modified or replaced without affecting others, allowing for flexibility in adapting to changes in requirements or technology.
 ### Enhanced Testability:
